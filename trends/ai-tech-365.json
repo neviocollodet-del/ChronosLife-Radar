@@ -6,19 +6,19 @@
  "items": [
   {
    "topic": "agentic",
-   "evidence_count": 4028,
+   "evidence_count": 4027,
    "independent_source_labels": 4,
-   "recent_count": 2070,
-   "previous_count": 1958,
-   "momentum": 3,
+   "recent_count": 2062,
+   "previous_count": 1965,
+   "momentum": 2,
    "score_status": "ok"
   },
   {
    "topic": "AI agent",
-   "evidence_count": 3505,
+   "evidence_count": 3509,
    "independent_source_labels": 4,
-   "recent_count": 1567,
-   "previous_count": 1938,
+   "recent_count": 1570,
+   "previous_count": 1939,
    "momentum": -11,
    "score_status": "ok"
   },
@@ -53,16 +53,16 @@
    "topic": "fine-tuning",
    "evidence_count": 543,
    "independent_source_labels": 4,
-   "recent_count": 357,
-   "previous_count": 186,
-   "momentum": 31,
+   "recent_count": 359,
+   "previous_count": 184,
+   "momentum": 32,
    "score_status": "ok"
   },
   {
    "topic": "humanoid",
-   "evidence_count": 381,
+   "evidence_count": 382,
    "independent_source_labels": 3,
-   "recent_count": 223,
+   "recent_count": 224,
    "previous_count": 158,
    "momentum": 17,
    "score_status": "ok"
