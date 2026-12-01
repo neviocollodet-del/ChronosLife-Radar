@@ -1,11 +1,11 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "generated_by": "regole",
  "visions": [
   {
    "headline": "reasoning: in crescita",
    "facts": [
-    "744 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
+    "881 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 2.",
     "Momentum calcolato: +100 (scala da -100 a +100)."
    ],
@@ -30,47 +30,47 @@
    "topic": "reasoning",
    "sources": [
     {
-     "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
-     "link": "https://arxiv.org/abs/2611.35158",
+     "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
+     "link": "https://arxiv.org/abs/2611.38092",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
-     "link": "https://arxiv.org/abs/2611.35160",
+     "title": "Model Internals Speak Volumes: J-Lens Loudness Predicts Decodability",
+     "link": "https://arxiv.org/abs/2611.38349",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "An agentic system for automated evidence-grounded echocardiography interpretation",
-     "link": "https://arxiv.org/abs/2611.35311",
+     "title": "Verification Beats Voting, If the Verifier Is Stronger: Gold-Free Answer Selection Without Re-Solving",
+     "link": "https://arxiv.org/abs/2611.38395",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "DATUM: A System of Syntactic Kernel and Semantic Wrapper for Trustworthy LLM Spatial Reasoning",
-     "link": "https://arxiv.org/abs/2611.35600",
+     "title": "Easy to Solve, Hard to Break? Label-Free Prediction of Answer Robustness in Reasoning Models",
+     "link": "https://arxiv.org/abs/2611.38628",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects",
-     "link": "https://arxiv.org/abs/2611.35635",
+     "title": "LLMApp: Unleashing the Power of Large Language Model for Mobile App Usage Prediction",
+     "link": "https://arxiv.org/abs/2611.38772",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass",
-     "link": "https://arxiv.org/abs/2611.35673",
+     "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+     "link": "https://arxiv.org/abs/2611.38800",
      "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 744,
+    "recent": 881,
     "previous": 0,
-    "evidence_30": 744
+    "evidence_30": 881
    }
   },
   {
    "headline": "automation: in crescita",
    "facts": [
-    "53 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
+    "58 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 2.",
     "Momentum calcolato: +100 (scala da -100 a +100)."
    ],
@@ -95,28 +95,28 @@
    "topic": "automation",
    "sources": [
     {
-     "title": "Avatar-Based Conversational AI Assistants in Engineering Education: Towards Process Automation in Chemical Engineering",
-     "link": "https://arxiv.org/abs/2611.36007",
+     "title": "OriGent: Post-Training Hardware Engineering Agents through Scalable Environment Synthesis",
+     "link": "https://arxiv.org/abs/2611.38637",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Beyond Automation: How LLMs Change Human Penetration Testing",
-     "link": "https://arxiv.org/abs/2611.35470",
+     "title": "Interpretable Artificial Intelligence for Industrial Automation",
+     "link": "https://arxiv.org/abs/2611.39461",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Config But Verify! ReGeNet: A Reflective Multi-Agent Framework for Multimodal Intent-Based Networking",
-     "link": "https://arxiv.org/abs/2611.36629",
+     "title": "OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents",
+     "link": "https://arxiv.org/abs/2611.40707",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Towards LLM-Driven Automation of Lagrangian Relaxation Design for Mixed-Integer Linear Programs",
-     "link": "https://arxiv.org/abs/2611.37386",
+     "title": "ChemGuard-MS: Decoupling Action Classification from Molecular Screening to Prevent Dual-Use Chemical Misuse in Language Models",
+     "link": "https://arxiv.org/abs/2611.37991",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Representation Handoffs for OpenArm-Based Laboratory Mobile Manipulation",
-     "link": "https://arxiv.org/abs/2608.07154",
+     "title": "SmartIntent: A Serverless Edge Intelligence Architecture with Local LLMs for Building Automation",
+     "link": "https://arxiv.org/abs/2611.38743",
      "source": "arxiv-cs-ai"
     },
     {
@@ -127,9 +127,9 @@
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 53,
+    "recent": 58,
     "previous": 0,
-    "evidence_30": 53
+    "evidence_30": 58
    }
   },
   {
@@ -195,9 +195,9 @@
   {
    "headline": "supply chain: in crescita",
    "facts": [
-    "74 evidenze negli ultimi 45 giorni contro 46 nei 45 precedenti.",
-    "Fonti distinte che ne parlano: 2.",
-    "Momentum calcolato: +23 (scala da -100 a +100)."
+    "77 evidenze negli ultimi 45 giorni contro 46 nei 45 precedenti.",
+    "Fonti distinte che ne parlano: 3.",
+    "Momentum calcolato: +25 (scala da -100 a +100)."
    ],
    "hypotheses": [
     "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
@@ -220,6 +220,21 @@
    "topic": "supply chain",
    "sources": [
     {
+     "title": "Nvidia partners with colleges, universities to develop training courses",
+     "link": "https://www.manufacturingdive.com/news/nvidia-data-center-course-work-training-supply-chain-jobs/875965/",
+     "source": "manufacturingdive"
+    },
+    {
+     "title": "Dole Packaged Foods to close plants to streamline supply chain",
+     "link": "https://www.supplychaindive.com/news/dole-packaged-foods-to-close-plants-to-streamline-supply-chain/875932/",
+     "source": "supplychaindive"
+    },
+    {
+     "title": "Airbus to sell US space unit to Cerberus Capital Management",
+     "link": "https://www.manufacturingdive.com/news/airbus-cerberus-capital-management-us-space-systems-business-m-a/875803/",
+     "source": "manufacturingdive"
+    },
+    {
      "title": "Navigating uncertainty: How to improve supply chain resilience in 2027",
      "link": "https://www.supplychaindive.com/spons/navigating-uncertainty-how-to-improve-supply-chain-resilience-in-2027/875575/",
      "source": "supplychaindive"
@@ -233,36 +248,21 @@
      "title": "Procter & Gamble plans supply chain workforce cuts as automation expands",
      "link": "https://www.supplychaindive.com/news/procter-gamble-plans-supply-chain-workforce-cuts-as-automation-expands/875533/",
      "source": "supplychaindive"
-    },
-    {
-     "title": "Meta strikes deals to boost low-carbon materials production",
-     "link": "https://www.supplychaindive.com/news/meta-strikes-deals-to-boost-low-carbon-materials-production/875095/",
-     "source": "supplychaindive"
-    },
-    {
-     "title": "Starbucks inventory availability at ‘all-time high’ with daily deliveries, CEO says",
-     "link": "https://www.supplychaindive.com/news/starbucks-inventory-availability-at-all-time-high-with-daily-deliveries/874923/",
-     "source": "supplychaindive"
-    },
-    {
-     "title": "Wrangler parent company plans to beef up inventory spending",
-     "link": "https://www.supplychaindive.com/news/wrangler-parent-company-plans-to-beef-up-inventory-spending/874783/",
-     "source": "supplychaindive"
     }
    ],
    "baseline": {
-    "momentum": 23,
-    "recent": 74,
+    "momentum": 25,
+    "recent": 77,
     "previous": 46,
-    "evidence_30": 46
+    "evidence_30": 50
    }
   },
   {
    "headline": "wearable: in crescita",
    "facts": [
-    "18 evidenze negli ultimi 45 giorni contro 10 nei 45 precedenti.",
+    "17 evidenze negli ultimi 45 giorni contro 8 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 2.",
-    "Momentum calcolato: +29 (scala da -100 a +100)."
+    "Momentum calcolato: +36 (scala da -100 a +100)."
    ],
    "hypotheses": [
     "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
@@ -296,9 +296,9 @@
     }
    ],
    "baseline": {
-    "momentum": 29,
-    "recent": 18,
-    "previous": 10,
+    "momentum": 36,
+    "recent": 17,
+    "previous": 8,
     "evidence_30": 14
    }
   },

@@ -1,16 +1,16 @@
 {
  "sector_id": "operations",
  "window_days": 90,
- "data_status": "insufficient",
- "items_scanned": 18,
+ "data_status": "ok",
+ "items_scanned": 21,
  "items": [
   {
    "topic": "supply chain",
-   "evidence_count": 120,
-   "independent_source_labels": 2,
-   "recent_count": 74,
+   "evidence_count": 123,
+   "independent_source_labels": 3,
+   "recent_count": 77,
    "previous_count": 46,
-   "momentum": 23,
+   "momentum": 25,
    "score_status": "ok"
   },
   {
@@ -24,11 +24,11 @@
   },
   {
    "topic": "logistics",
-   "evidence_count": 18,
+   "evidence_count": 17,
    "independent_source_labels": 2,
    "recent_count": 8,
-   "previous_count": 10,
-   "momentum": -11,
+   "previous_count": 9,
+   "momentum": -6,
    "score_status": "ok"
   },
   {

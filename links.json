@@ -3,27 +3,37 @@
   {
    "a": "multimodal",
    "b": "reasoning",
-   "count": 101
+   "count": 116
   },
   {
    "a": "agentic",
    "b": "reasoning",
-   "count": 82
+   "count": 96
   },
   {
    "a": "fine-tuning",
    "b": "reasoning",
-   "count": 48
+   "count": 64
   },
   {
    "a": "agentic",
    "b": "multimodal",
-   "count": 34
+   "count": 41
   },
   {
    "a": "fine-tuning",
    "b": "multimodal",
-   "count": 18
+   "count": 21
+  },
+  {
+   "a": "agentic",
+   "b": "robotics",
+   "count": 16
+  },
+  {
+   "a": "agentic",
+   "b": "fine-tuning",
+   "count": 14
   },
   {
    "a": "agentic",
@@ -33,31 +43,51 @@
   {
    "a": "reasoning",
    "b": "robotics",
-   "count": 12
-  },
-  {
-   "a": "agentic",
-   "b": "fine-tuning",
-   "count": 11
-  },
-  {
-   "a": "agentic",
-   "b": "robotics",
-   "count": 11
+   "count": 13
   },
   {
    "a": "RAG",
    "b": "agentic",
-   "count": 9
+   "count": 12
   },
   {
    "a": "RAG",
    "b": "reasoning",
+   "count": 12
+  },
+  {
+   "a": "humanoid",
+   "b": "multimodal",
+   "count": 10
+  },
+  {
+   "a": "humanoid",
+   "b": "robotics",
+   "count": 10
+  },
+  {
+   "a": "humanoid",
+   "b": "reasoning",
    "count": 9
+  },
+  {
+   "a": "agentic",
+   "b": "humanoid",
+   "count": 8
   },
   {
    "a": "multimodal",
    "b": "robotics",
+   "count": 8
+  },
+  {
+   "a": "AI agent",
+   "b": "reasoning",
+   "count": 7
+  },
+  {
+   "a": "RAG",
+   "b": "multimodal",
    "count": 7
   },
   {
@@ -66,28 +96,8 @@
    "count": 6
   },
   {
-   "a": "humanoid",
-   "b": "reasoning",
-   "count": 6
-  },
-  {
-   "a": "humanoid",
-   "b": "robotics",
-   "count": 6
-  },
-  {
-   "a": "AI agent",
-   "b": "reasoning",
-   "count": 5
-  },
-  {
    "a": "automation",
    "b": "reasoning",
-   "count": 5
-  },
-  {
-   "a": "humanoid",
-   "b": "multimodal",
    "count": 5
   },
   {
@@ -96,19 +106,14 @@
    "count": 4
   },
   {
-   "a": "RAG",
-   "b": "multimodal",
+   "a": "fine-tuning",
+   "b": "humanoid",
    "count": 4
   },
   {
    "a": "RAG",
    "b": "fine-tuning",
-   "count": 2
-  },
-  {
-   "a": "agentic",
-   "b": "humanoid",
-   "count": 2
+   "count": 3
   },
   {
    "a": "AI agent",
@@ -117,11 +122,6 @@
   },
   {
    "a": "AI agent",
-   "b": "automation",
-   "count": 1
-  },
-  {
-   "a": "RAG",
    "b": "automation",
    "count": 1
   }

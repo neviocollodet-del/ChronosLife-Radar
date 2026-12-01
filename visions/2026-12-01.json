@@ -1,0 +1,339 @@
+{
+ "date": "2026-12-01",
+ "generated_by": "regole",
+ "visions": [
+  {
+   "headline": "reasoning: in crescita",
+   "facts": [
+    "881 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
+    "Fonti distinte che ne parlano: 2.",
+    "Momentum calcolato: +100 (scala da -100 a +100)."
+   ],
+   "hypotheses": [
+    "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
+   ],
+   "scenarios": [
+    {
+     "label": "Prosegue",
+     "text": "Le evidenze continuano ad aumentare e l'argomento entra nel dibattito generale."
+    },
+    {
+     "label": "Si ferma",
+     "text": "Il picco era legato a pochi eventi e l'attenzione torna ai livelli precedenti."
+    }
+   ],
+   "confidence": "media",
+   "limits": "Basato su conteggi di notizie da poche fonti pubbliche: non misura qualita' o impatto reale.",
+   "generated_by": "regole",
+   "sector_id": "ai-tech",
+   "sector_name": "AI e tecnologia",
+   "topic": "reasoning",
+   "sources": [
+    {
+     "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
+     "link": "https://arxiv.org/abs/2611.38092",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Model Internals Speak Volumes: J-Lens Loudness Predicts Decodability",
+     "link": "https://arxiv.org/abs/2611.38349",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Verification Beats Voting, If the Verifier Is Stronger: Gold-Free Answer Selection Without Re-Solving",
+     "link": "https://arxiv.org/abs/2611.38395",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Easy to Solve, Hard to Break? Label-Free Prediction of Answer Robustness in Reasoning Models",
+     "link": "https://arxiv.org/abs/2611.38628",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "LLMApp: Unleashing the Power of Large Language Model for Mobile App Usage Prediction",
+     "link": "https://arxiv.org/abs/2611.38772",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+     "link": "https://arxiv.org/abs/2611.38800",
+     "source": "arxiv-cs-ai"
+    }
+   ],
+   "baseline": {
+    "momentum": 100,
+    "recent": 881,
+    "previous": 0,
+    "evidence_30": 881
+   }
+  },
+  {
+   "headline": "automation: in crescita",
+   "facts": [
+    "58 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
+    "Fonti distinte che ne parlano: 2.",
+    "Momentum calcolato: +100 (scala da -100 a +100)."
+   ],
+   "hypotheses": [
+    "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
+   ],
+   "scenarios": [
+    {
+     "label": "Prosegue",
+     "text": "Le evidenze continuano ad aumentare e l'argomento entra nel dibattito generale."
+    },
+    {
+     "label": "Si ferma",
+     "text": "Il picco era legato a pochi eventi e l'attenzione torna ai livelli precedenti."
+    }
+   ],
+   "confidence": "media",
+   "limits": "Basato su conteggi di notizie da poche fonti pubbliche: non misura qualita' o impatto reale.",
+   "generated_by": "regole",
+   "sector_id": "ai-tech",
+   "sector_name": "AI e tecnologia",
+   "topic": "automation",
+   "sources": [
+    {
+     "title": "OriGent: Post-Training Hardware Engineering Agents through Scalable Environment Synthesis",
+     "link": "https://arxiv.org/abs/2611.38637",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Interpretable Artificial Intelligence for Industrial Automation",
+     "link": "https://arxiv.org/abs/2611.39461",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents",
+     "link": "https://arxiv.org/abs/2611.40707",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "ChemGuard-MS: Decoupling Action Classification from Molecular Screening to Prevent Dual-Use Chemical Misuse in Language Models",
+     "link": "https://arxiv.org/abs/2611.37991",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "SmartIntent: A Serverless Edge Intelligence Architecture with Local LLMs for Building Automation",
+     "link": "https://arxiv.org/abs/2611.38743",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Representation Handoffs for OpenArm-Based Laboratory Mobile Manipulation",
+     "link": "https://arxiv.org/abs/2608.07154",
+     "source": "arxiv-cs-ro"
+    }
+   ],
+   "baseline": {
+    "momentum": 100,
+    "recent": 58,
+    "previous": 0,
+    "evidence_30": 58
+   }
+  },
+  {
+   "headline": "automation: in crescita",
+   "facts": [
+    "5 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
+    "Fonti distinte che ne parlano: 2.",
+    "Momentum calcolato: +100 (scala da -100 a +100)."
+   ],
+   "hypotheses": [
+    "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
+   ],
+   "scenarios": [
+    {
+     "label": "Prosegue",
+     "text": "Le evidenze continuano ad aumentare e l'argomento entra nel dibattito generale."
+    },
+    {
+     "label": "Si ferma",
+     "text": "Il picco era legato a pochi eventi e l'attenzione torna ai livelli precedenti."
+    }
+   ],
+   "confidence": "media",
+   "limits": "Basato su conteggi di notizie da poche fonti pubbliche: non misura qualita' o impatto reale.",
+   "generated_by": "regole",
+   "sector_id": "operations",
+   "sector_name": "Industria e Operations",
+   "topic": "automation",
+   "sources": [
+    {
+     "title": "How Lego is leveraging automation with its latest Portugal factory",
+     "link": "https://www.supplychaindive.com/news/how-lego-is-leveraging-automation-with-its-latest-portugal-factory/875620/",
+     "source": "supplychaindive"
+    },
+    {
+     "title": "Procter & Gamble plans supply chain workforce cuts as automation expands",
+     "link": "https://www.supplychaindive.com/news/procter-gamble-plans-supply-chain-workforce-cuts-as-automation-expands/875533/",
+     "source": "supplychaindive"
+    },
+    {
+     "title": "From PLCs to AI: How Rockwell Automation is evolving in the digital age",
+     "link": "https://www.manufacturingdive.com/news/how-rockwell-automation-evolving-digital-age-plcs-ai-orchestration/875468/",
+     "source": "manufacturingdive"
+    },
+    {
+     "title": "How Lego is leveraging automation with its latest Portugal factory",
+     "link": "https://www.manufacturingdive.com/news/lego-group-coo-carsten-rasmussen-manufacturing-portugal-virginia/875444/",
+     "source": "manufacturingdive"
+    },
+    {
+     "title": "How smart manufacturing is shaping the automotive industry",
+     "link": "https://www.manufacturingdive.com/news/how-smart-manufacturing-reshapes-automotive-industry-rockwell-car/875181/",
+     "source": "manufacturingdive"
+    }
+   ],
+   "baseline": {
+    "momentum": 100,
+    "recent": 5,
+    "previous": 0,
+    "evidence_30": 5
+   }
+  },
+  {
+   "headline": "supply chain: in crescita",
+   "facts": [
+    "77 evidenze negli ultimi 45 giorni contro 46 nei 45 precedenti.",
+    "Fonti distinte che ne parlano: 3.",
+    "Momentum calcolato: +25 (scala da -100 a +100)."
+   ],
+   "hypotheses": [
+    "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
+   ],
+   "scenarios": [
+    {
+     "label": "Prosegue",
+     "text": "Le evidenze continuano ad aumentare e l'argomento entra nel dibattito generale."
+    },
+    {
+     "label": "Si ferma",
+     "text": "Il picco era legato a pochi eventi e l'attenzione torna ai livelli precedenti."
+    }
+   ],
+   "confidence": "media",
+   "limits": "Basato su conteggi di notizie da poche fonti pubbliche: non misura qualita' o impatto reale.",
+   "generated_by": "regole",
+   "sector_id": "operations",
+   "sector_name": "Industria e Operations",
+   "topic": "supply chain",
+   "sources": [
+    {
+     "title": "Nvidia partners with colleges, universities to develop training courses",
+     "link": "https://www.manufacturingdive.com/news/nvidia-data-center-course-work-training-supply-chain-jobs/875965/",
+     "source": "manufacturingdive"
+    },
+    {
+     "title": "Dole Packaged Foods to close plants to streamline supply chain",
+     "link": "https://www.supplychaindive.com/news/dole-packaged-foods-to-close-plants-to-streamline-supply-chain/875932/",
+     "source": "supplychaindive"
+    },
+    {
+     "title": "Airbus to sell US space unit to Cerberus Capital Management",
+     "link": "https://www.manufacturingdive.com/news/airbus-cerberus-capital-management-us-space-systems-business-m-a/875803/",
+     "source": "manufacturingdive"
+    },
+    {
+     "title": "Navigating uncertainty: How to improve supply chain resilience in 2027",
+     "link": "https://www.supplychaindive.com/spons/navigating-uncertainty-how-to-improve-supply-chain-resilience-in-2027/875575/",
+     "source": "supplychaindive"
+    },
+    {
+     "title": "PETA alleges animal abuse in PepsiCo’s supply chain",
+     "link": "https://www.supplychaindive.com/news/peta-alleges-animal-abuse-in-pepsicos-supply-chain/875654/",
+     "source": "supplychaindive"
+    },
+    {
+     "title": "Procter & Gamble plans supply chain workforce cuts as automation expands",
+     "link": "https://www.supplychaindive.com/news/procter-gamble-plans-supply-chain-workforce-cuts-as-automation-expands/875533/",
+     "source": "supplychaindive"
+    }
+   ],
+   "baseline": {
+    "momentum": 25,
+    "recent": 77,
+    "previous": 46,
+    "evidence_30": 50
+   }
+  },
+  {
+   "headline": "wearable: in crescita",
+   "facts": [
+    "17 evidenze negli ultimi 45 giorni contro 8 nei 45 precedenti.",
+    "Fonti distinte che ne parlano: 2.",
+    "Momentum calcolato: +36 (scala da -100 a +100)."
+   ],
+   "hypotheses": [
+    "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
+   ],
+   "scenarios": [
+    {
+     "label": "Prosegue",
+     "text": "Le evidenze continuano ad aumentare e l'argomento entra nel dibattito generale."
+    },
+    {
+     "label": "Si ferma",
+     "text": "Il picco era legato a pochi eventi e l'attenzione torna ai livelli precedenti."
+    }
+   ],
+   "confidence": "media",
+   "limits": "Basato su conteggi di notizie da poche fonti pubbliche: non misura qualita' o impatto reale.",
+   "generated_by": "regole",
+   "sector_id": "sport",
+   "sector_name": "Sport e innovazione",
+   "topic": "wearable",
+   "sources": [
+    {
+     "title": "Tiny magnets deep inside the brain could transform Parkinson’s treatment",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261116023354.htm",
+     "source": "sciencedaily-sports"
+    },
+    {
+     "title": "New wearable ultrasound patch boosts REM sleep without drugs or surgery",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261116014842.htm",
+     "source": "sciencedaily-sports"
+    }
+   ],
+   "baseline": {
+    "momentum": 36,
+    "recent": 17,
+    "previous": 8,
+    "evidence_30": 14
+   }
+  },
+  {
+   "headline": "heart rate: segnale da osservare",
+   "facts": [
+    "2 evidenze negli ultimi 45 giorni contro 4 nei 45 precedenti.",
+    "Fonti distinte che ne parlano: 1."
+   ],
+   "hypotheses": [
+    "Segnale ancora debole: potrebbe essere rumore. Va solo tenuto d'occhio."
+   ],
+   "scenarios": [
+    {
+     "label": "Si conferma",
+     "text": "Nei prossimi giorni compaiono nuove evidenze da fonti diverse."
+    },
+    {
+     "label": "Svanisce",
+     "text": "Non arrivano altre evidenze e il segnale scompare."
+    }
+   ],
+   "confidence": "bassa",
+   "limits": "Basato su conteggi di notizie da poche fonti pubbliche: non misura qualita' o impatto reale.",
+   "generated_by": "regole",
+   "sector_id": "sport",
+   "sector_name": "Sport e innovazione",
+   "topic": "heart rate",
+   "sources": [],
+   "baseline": {
+    "momentum": null,
+    "recent": 2,
+    "previous": 4,
+    "evidence_30": 1
+   }
+  }
+ ]
+}
