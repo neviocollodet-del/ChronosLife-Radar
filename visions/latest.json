@@ -1,11 +1,11 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-03",
  "generated_by": "regole",
  "visions": [
   {
    "headline": "reasoning: in crescita",
    "facts": [
-    "881 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
+    "963 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 2.",
     "Momentum calcolato: +100 (scala da -100 a +100)."
    ],
@@ -30,47 +30,47 @@
    "topic": "reasoning",
    "sources": [
     {
-     "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
-     "link": "https://arxiv.org/abs/2611.38092",
+     "title": "Scaling Proactive Compute: When Agents Anticipate the Task",
+     "link": "https://arxiv.org/abs/2612.00191",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Model Internals Speak Volumes: J-Lens Loudness Predicts Decodability",
-     "link": "https://arxiv.org/abs/2611.38349",
+     "title": "Separating Base-Model and RL Contributions to Math Reasoning Gains",
+     "link": "https://arxiv.org/abs/2612.00364",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Verification Beats Voting, If the Verifier Is Stronger: Gold-Free Answer Selection Without Re-Solving",
-     "link": "https://arxiv.org/abs/2611.38395",
+     "title": "Source Exclusion and Datamarking in Scientific Claim Verification under Prompt Injection",
+     "link": "https://arxiv.org/abs/2612.00409",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Easy to Solve, Hard to Break? Label-Free Prediction of Answer Robustness in Reasoning Models",
-     "link": "https://arxiv.org/abs/2611.38628",
+     "title": "FormalClaw: Reliable Agent Communication through Verification-Grounded Protocol",
+     "link": "https://arxiv.org/abs/2612.00411",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "LLMApp: Unleashing the Power of Large Language Model for Mobile App Usage Prediction",
-     "link": "https://arxiv.org/abs/2611.38772",
+     "title": "Learning to Redirect and Stop: Self-Teaching Control for Reasoning Models",
+     "link": "https://arxiv.org/abs/2612.00480",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
-     "link": "https://arxiv.org/abs/2611.38800",
+     "title": "Higher-Order Symbolic Guidance for Faithful LLM Reasoning: A Neuro-Symbolic Approach to Team-Level Behavioral Prediction",
+     "link": "https://arxiv.org/abs/2612.00610",
      "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 881,
+    "recent": 963,
     "previous": 0,
-    "evidence_30": 881
+    "evidence_30": 963
    }
   },
   {
    "headline": "automation: in crescita",
    "facts": [
-    "58 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
+    "71 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 2.",
     "Momentum calcolato: +100 (scala da -100 a +100)."
    ],
@@ -95,47 +95,47 @@
    "topic": "automation",
    "sources": [
     {
-     "title": "OriGent: Post-Training Hardware Engineering Agents through Scalable Environment Synthesis",
-     "link": "https://arxiv.org/abs/2611.38637",
+     "title": "Physical Coding for Brownfield Laboratory Automation with Multi-Modal Agentic Mobile AI Robot",
+     "link": "https://arxiv.org/abs/2612.00384",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Interpretable Artificial Intelligence for Industrial Automation",
-     "link": "https://arxiv.org/abs/2611.39461",
+     "title": "Trajectory-Cost Optimization for Multi-Stage LLM Routing with Finite-Sample Deployment Guarantees",
+     "link": "https://arxiv.org/abs/2612.02027",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents",
-     "link": "https://arxiv.org/abs/2611.40707",
+     "title": "Bounded Autonomy and Verifiable Safety for Agentic AI Enabled Automation",
+     "link": "https://arxiv.org/abs/2610.08815",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "ChemGuard-MS: Decoupling Action Classification from Molecular Screening to Prevent Dual-Use Chemical Misuse in Language Models",
-     "link": "https://arxiv.org/abs/2611.37991",
+     "title": "An Empirical Study of Vulnerability Localization with Third-Party Reports",
+     "link": "https://arxiv.org/abs/2612.00291",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "SmartIntent: A Serverless Edge Intelligence Architecture with Local LLMs for Building Automation",
-     "link": "https://arxiv.org/abs/2611.38743",
+     "title": "Software Engineering After Human Comprehension? Review the Checks Instead of Code",
+     "link": "https://arxiv.org/abs/2612.01434",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Representation Handoffs for OpenArm-Based Laboratory Mobile Manipulation",
-     "link": "https://arxiv.org/abs/2608.07154",
-     "source": "arxiv-cs-ro"
+     "title": "When Automation Acts: Accountability Gaps in AI-Enabled SIEM/SOAR",
+     "link": "https://arxiv.org/abs/2612.01969",
+     "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 58,
+    "recent": 71,
     "previous": 0,
-    "evidence_30": 58
+    "evidence_30": 71
    }
   },
   {
    "headline": "automation: in crescita",
    "facts": [
-    "5 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
+    "6 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 2.",
     "Momentum calcolato: +100 (scala da -100 a +100)."
    ],
@@ -159,6 +159,11 @@
    "sector_name": "Industria e Operations",
    "topic": "automation",
    "sources": [
+    {
+     "title": "Data center development in flux after midterm election results",
+     "link": "https://www.manufacturingdive.com/news/data-center-development-in-flux-after-midterm-election-results-rockwell/876118/",
+     "source": "manufacturingdive"
+    },
     {
      "title": "How Lego is leveraging automation with its latest Portugal factory",
      "link": "https://www.supplychaindive.com/news/how-lego-is-leveraging-automation-with-its-latest-portugal-factory/875620/",
@@ -187,17 +192,17 @@
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 5,
+    "recent": 6,
     "previous": 0,
-    "evidence_30": 5
+    "evidence_30": 6
    }
   },
   {
    "headline": "supply chain: in crescita",
    "facts": [
-    "77 evidenze negli ultimi 45 giorni contro 46 nei 45 precedenti.",
+    "77 evidenze negli ultimi 45 giorni contro 47 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 3.",
-    "Momentum calcolato: +25 (scala da -100 a +100)."
+    "Momentum calcolato: +24 (scala da -100 a +100)."
    ],
    "hypotheses": [
     "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
@@ -251,18 +256,18 @@
     }
    ],
    "baseline": {
-    "momentum": 25,
+    "momentum": 24,
     "recent": 77,
-    "previous": 46,
-    "evidence_30": 50
+    "previous": 47,
+    "evidence_30": 51
    }
   },
   {
    "headline": "wearable: in crescita",
    "facts": [
-    "17 evidenze negli ultimi 45 giorni contro 8 nei 45 precedenti.",
+    "16 evidenze negli ultimi 45 giorni contro 7 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 2.",
-    "Momentum calcolato: +36 (scala da -100 a +100)."
+    "Momentum calcolato: +39 (scala da -100 a +100)."
    ],
    "hypotheses": [
     "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
@@ -296,16 +301,16 @@
     }
    ],
    "baseline": {
-    "momentum": 36,
-    "recent": 17,
-    "previous": 8,
+    "momentum": 39,
+    "recent": 16,
+    "previous": 7,
     "evidence_30": 14
    }
   },
   {
-   "headline": "heart rate: segnale da osservare",
+   "headline": "recovery: segnale da osservare",
    "facts": [
-    "2 evidenze negli ultimi 45 giorni contro 4 nei 45 precedenti.",
+    "3 evidenze negli ultimi 45 giorni contro 3 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 1."
    ],
    "hypotheses": [
@@ -326,13 +331,44 @@
    "generated_by": "regole",
    "sector_id": "sport",
    "sector_name": "Sport e innovazione",
-   "topic": "heart rate",
-   "sources": [],
+   "topic": "recovery",
+   "sources": [
+    {
+     "title": "Why damaged nerves struggle to heal may come down to a single protein",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+     "source": "sciencedaily-sports"
+    },
+    {
+     "title": "World’s largest trial of robotic knee replacement reveals surprising results",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261124055904.htm",
+     "source": "sciencedaily-sports"
+    },
+    {
+     "title": "Too much exercise could leave your brain stuck in overdrive",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261117033923.htm",
+     "source": "sciencedaily-sports"
+    },
+    {
+     "title": "Scientists discover how deep sleep builds muscle, burns fat, and boosts the brain",
+     "link": "https://www.sciencedaily.com/releases/2026/10/261016081140.htm",
+     "source": "sciencedaily-sports"
+    },
+    {
+     "title": "Scientists reveal why some workout recovery tricks can backfire",
+     "link": "https://www.sciencedaily.com/releases/2026/10/261013015805.htm",
+     "source": "sciencedaily-sports"
+    },
+    {
+     "title": "Just 10 minutes of daily exercise could unlock deeper sleep",
+     "link": "https://www.sciencedaily.com/releases/2026/10/261008102721.htm",
+     "source": "sciencedaily-sports"
+    }
+   ],
    "baseline": {
     "momentum": null,
-    "recent": 2,
-    "previous": 4,
-    "evidence_30": 1
+    "recent": 3,
+    "previous": 3,
+    "evidence_30": 3
    }
   }
  ]

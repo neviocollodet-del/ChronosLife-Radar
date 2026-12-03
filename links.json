@@ -3,22 +3,22 @@
   {
    "a": "multimodal",
    "b": "reasoning",
-   "count": 116
+   "count": 124
   },
   {
    "a": "agentic",
    "b": "reasoning",
-   "count": 96
+   "count": 109
   },
   {
    "a": "fine-tuning",
    "b": "reasoning",
-   "count": 64
+   "count": 66
   },
   {
    "a": "agentic",
    "b": "multimodal",
-   "count": 41
+   "count": 44
   },
   {
    "a": "fine-tuning",
@@ -28,7 +28,22 @@
   {
    "a": "agentic",
    "b": "robotics",
-   "count": 16
+   "count": 18
+  },
+  {
+   "a": "agentic",
+   "b": "automation",
+   "count": 17
+  },
+  {
+   "a": "reasoning",
+   "b": "robotics",
+   "count": 15
+  },
+  {
+   "a": "RAG",
+   "b": "reasoning",
+   "count": 14
   },
   {
    "a": "agentic",
@@ -36,34 +51,24 @@
    "count": 14
   },
   {
-   "a": "agentic",
-   "b": "automation",
-   "count": 13
-  },
-  {
-   "a": "reasoning",
-   "b": "robotics",
-   "count": 13
-  },
-  {
    "a": "RAG",
    "b": "agentic",
-   "count": 12
-  },
-  {
-   "a": "RAG",
-   "b": "reasoning",
-   "count": 12
+   "count": 13
   },
   {
    "a": "humanoid",
    "b": "multimodal",
-   "count": 10
+   "count": 13
+  },
+  {
+   "a": "multimodal",
+   "b": "robotics",
+   "count": 13
   },
   {
    "a": "humanoid",
    "b": "robotics",
-   "count": 10
+   "count": 12
   },
   {
    "a": "humanoid",
@@ -71,19 +76,14 @@
    "count": 9
   },
   {
+   "a": "AI agent",
+   "b": "reasoning",
+   "count": 8
+  },
+  {
    "a": "agentic",
    "b": "humanoid",
    "count": 8
-  },
-  {
-   "a": "multimodal",
-   "b": "robotics",
-   "count": 8
-  },
-  {
-   "a": "AI agent",
-   "b": "reasoning",
-   "count": 7
   },
   {
    "a": "RAG",
@@ -92,23 +92,23 @@
   },
   {
    "a": "automation",
-   "b": "robotics",
+   "b": "reasoning",
    "count": 6
   },
   {
    "a": "automation",
-   "b": "reasoning",
-   "count": 5
+   "b": "robotics",
+   "count": 6
   },
   {
    "a": "AI agent",
    "b": "agentic",
-   "count": 4
+   "count": 5
   },
   {
    "a": "fine-tuning",
    "b": "humanoid",
-   "count": 4
+   "count": 5
   },
   {
    "a": "RAG",
