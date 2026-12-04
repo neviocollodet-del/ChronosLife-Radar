@@ -6,11 +6,11 @@
  "items": [
   {
    "topic": "agentic",
-   "evidence_count": 1291,
+   "evidence_count": 1292,
    "independent_source_labels": 4,
-   "recent_count": 915,
-   "previous_count": 376,
-   "momentum": 42,
+   "recent_count": 912,
+   "previous_count": 380,
+   "momentum": 41,
    "score_status": "ok"
   },
   {
@@ -24,18 +24,18 @@
   },
   {
    "topic": "AI agent",
-   "evidence_count": 827,
+   "evidence_count": 835,
    "independent_source_labels": 3,
-   "recent_count": 419,
-   "previous_count": 408,
-   "momentum": 1,
+   "recent_count": 424,
+   "previous_count": 411,
+   "momentum": 2,
    "score_status": "ok"
   },
   {
    "topic": "multimodal",
-   "evidence_count": 583,
+   "evidence_count": 584,
    "independent_source_labels": 4,
-   "recent_count": 548,
+   "recent_count": 549,
    "previous_count": 35,
    "momentum": 88,
    "score_status": "ok"
@@ -44,27 +44,27 @@
    "topic": "fine-tuning",
    "evidence_count": 427,
    "independent_source_labels": 4,
-   "recent_count": 407,
-   "previous_count": 20,
-   "momentum": 91,
+   "recent_count": 406,
+   "previous_count": 21,
+   "momentum": 90,
    "score_status": "ok"
   },
   {
    "topic": "robotics",
-   "evidence_count": 290,
+   "evidence_count": 291,
    "independent_source_labels": 3,
-   "recent_count": 230,
-   "previous_count": 60,
-   "momentum": 59,
+   "recent_count": 229,
+   "previous_count": 62,
+   "momentum": 57,
    "score_status": "ok"
   },
   {
    "topic": "humanoid",
    "evidence_count": 213,
    "independent_source_labels": 3,
-   "recent_count": 181,
-   "previous_count": 32,
-   "momentum": 70,
+   "recent_count": 182,
+   "previous_count": 31,
+   "momentum": 71,
    "score_status": "ok"
   },
   {
@@ -87,9 +87,9 @@
   },
   {
    "topic": "open-source model",
-   "evidence_count": 12,
+   "evidence_count": 13,
    "independent_source_labels": 1,
-   "recent_count": 3,
+   "recent_count": 4,
    "previous_count": 9,
    "momentum": null,
    "score_status": "dati insufficienti"

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "generated_by": "regole",
  "visions": [
   {
@@ -30,33 +30,33 @@
    "topic": "reasoning",
    "sources": [
     {
-     "title": "Scaling Proactive Compute: When Agents Anticipate the Task",
-     "link": "https://arxiv.org/abs/2612.00191",
+     "title": "Characterizing Latent Reasoning Dynamics in LLMs",
+     "link": "https://arxiv.org/abs/2612.02425",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Separating Base-Model and RL Contributions to Math Reasoning Gains",
-     "link": "https://arxiv.org/abs/2612.00364",
+     "title": "Asymptotic Optimality of $c\\mu$-Rule for LLM Inference Scheduling under Memory Constraint",
+     "link": "https://arxiv.org/abs/2611.04807",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Source Exclusion and Datamarking in Scientific Claim Verification under Prompt Injection",
-     "link": "https://arxiv.org/abs/2612.00409",
+     "title": "Guiding Diffusion Language Models with Denoising Entropy",
+     "link": "https://arxiv.org/abs/2512.21336",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "FormalClaw: Reliable Agent Communication through Verification-Grounded Protocol",
-     "link": "https://arxiv.org/abs/2612.00411",
+     "title": "IntegrityBench: Can LLMs Be Trusted as Co-Scientists? A Research Integrity Benchmark",
+     "link": "https://arxiv.org/abs/2608.12345",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Learning to Redirect and Stop: Self-Teaching Control for Reasoning Models",
-     "link": "https://arxiv.org/abs/2612.00480",
+     "title": "Beyond Risky Activities: Bridging the Supervision Gap for Situational Risk Reasoning",
+     "link": "https://arxiv.org/abs/2612.00573",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Higher-Order Symbolic Guidance for Faithful LLM Reasoning: A Neuro-Symbolic Approach to Team-Level Behavioral Prediction",
-     "link": "https://arxiv.org/abs/2612.00610",
+     "title": "OpenMedReason: Scientific Reasoning Supervision for Medical Vision-Language Models",
+     "link": "https://arxiv.org/abs/2606.12169",
      "source": "arxiv-cs-ai"
     }
    ],
@@ -95,23 +95,23 @@
    "topic": "automation",
    "sources": [
     {
-     "title": "Physical Coding for Brownfield Laboratory Automation with Multi-Modal Agentic Mobile AI Robot",
-     "link": "https://arxiv.org/abs/2612.00384",
+     "title": "Agentic AI for operating scientific instruments for nanoscale characterization",
+     "link": "https://arxiv.org/abs/2608.26198",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Trajectory-Cost Optimization for Multi-Stage LLM Routing with Finite-Sample Deployment Guarantees",
-     "link": "https://arxiv.org/abs/2612.02027",
-     "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "Bounded Autonomy and Verifiable Safety for Agentic AI Enabled Automation",
-     "link": "https://arxiv.org/abs/2610.08815",
-     "source": "arxiv-cs-ai"
+     "title": "SAGE-LabBench: A Hierarchical Benchmark for Bimanual Manipulation in Scientific Laboratory Workflows",
+     "link": "https://arxiv.org/abs/2612.01851",
+     "source": "arxiv-cs-ro"
     },
     {
      "title": "An Empirical Study of Vulnerability Localization with Third-Party Reports",
      "link": "https://arxiv.org/abs/2612.00291",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Physical Coding for Brownfield Laboratory Automation with Multi-Modal Agentic Mobile AI Robot",
+     "link": "https://arxiv.org/abs/2612.00384",
      "source": "arxiv-cs-ai"
     },
     {
@@ -120,8 +120,8 @@
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "When Automation Acts: Accountability Gaps in AI-Enabled SIEM/SOAR",
-     "link": "https://arxiv.org/abs/2612.01969",
+     "title": "Bounded Autonomy and Verifiable Safety for Agentic AI Enabled Automation",
+     "link": "https://arxiv.org/abs/2610.08815",
      "source": "arxiv-cs-ai"
     }
    ],
@@ -200,9 +200,9 @@
   {
    "headline": "supply chain: in crescita",
    "facts": [
-    "77 evidenze negli ultimi 45 giorni contro 47 nei 45 precedenti.",
+    "75 evidenze negli ultimi 45 giorni contro 50 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 3.",
-    "Momentum calcolato: +24 (scala da -100 a +100)."
+    "Momentum calcolato: +20 (scala da -100 a +100)."
    ],
    "hypotheses": [
     "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
@@ -224,6 +224,11 @@
    "sector_name": "Industria e Operations",
    "topic": "supply chain",
    "sources": [
+    {
+     "title": "Shein faces $100M FTC settlement over supply chain, cotton-origin claims",
+     "link": "https://www.supplychaindive.com/news/shein-faces-100m-ftc-settlement-over-supply-chain-cotton-origin-claims/876225/",
+     "source": "supplychaindive"
+    },
     {
      "title": "Nvidia partners with colleges, universities to develop training courses",
      "link": "https://www.manufacturingdive.com/news/nvidia-data-center-course-work-training-supply-chain-jobs/875965/",
@@ -248,26 +253,21 @@
      "title": "PETA alleges animal abuse in PepsiCo’s supply chain",
      "link": "https://www.supplychaindive.com/news/peta-alleges-animal-abuse-in-pepsicos-supply-chain/875654/",
      "source": "supplychaindive"
-    },
-    {
-     "title": "Procter & Gamble plans supply chain workforce cuts as automation expands",
-     "link": "https://www.supplychaindive.com/news/procter-gamble-plans-supply-chain-workforce-cuts-as-automation-expands/875533/",
-     "source": "supplychaindive"
     }
    ],
    "baseline": {
-    "momentum": 24,
-    "recent": 77,
-    "previous": 47,
-    "evidence_30": 51
+    "momentum": 20,
+    "recent": 75,
+    "previous": 50,
+    "evidence_30": 50
    }
   },
   {
    "headline": "wearable: in crescita",
    "facts": [
-    "16 evidenze negli ultimi 45 giorni contro 7 nei 45 precedenti.",
+    "16 evidenze negli ultimi 45 giorni contro 8 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 2.",
-    "Momentum calcolato: +39 (scala da -100 a +100)."
+    "Momentum calcolato: +33 (scala da -100 a +100)."
    ],
    "hypotheses": [
     "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
@@ -301,16 +301,16 @@
     }
    ],
    "baseline": {
-    "momentum": 39,
+    "momentum": 33,
     "recent": 16,
-    "previous": 7,
-    "evidence_30": 14
+    "previous": 8,
+    "evidence_30": 15
    }
   },
   {
-   "headline": "recovery: segnale da osservare",
+   "headline": "smartwatch: segnale da osservare",
    "facts": [
-    "3 evidenze negli ultimi 45 giorni contro 3 nei 45 precedenti.",
+    "5 evidenze negli ultimi 45 giorni contro 2 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 1."
    ],
    "hypotheses": [
@@ -331,44 +331,13 @@
    "generated_by": "regole",
    "sector_id": "sport",
    "sector_name": "Sport e innovazione",
-   "topic": "recovery",
-   "sources": [
-    {
-     "title": "Why damaged nerves struggle to heal may come down to a single protein",
-     "link": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
-     "source": "sciencedaily-sports"
-    },
-    {
-     "title": "World’s largest trial of robotic knee replacement reveals surprising results",
-     "link": "https://www.sciencedaily.com/releases/2026/11/261124055904.htm",
-     "source": "sciencedaily-sports"
-    },
-    {
-     "title": "Too much exercise could leave your brain stuck in overdrive",
-     "link": "https://www.sciencedaily.com/releases/2026/11/261117033923.htm",
-     "source": "sciencedaily-sports"
-    },
-    {
-     "title": "Scientists discover how deep sleep builds muscle, burns fat, and boosts the brain",
-     "link": "https://www.sciencedaily.com/releases/2026/10/261016081140.htm",
-     "source": "sciencedaily-sports"
-    },
-    {
-     "title": "Scientists reveal why some workout recovery tricks can backfire",
-     "link": "https://www.sciencedaily.com/releases/2026/10/261013015805.htm",
-     "source": "sciencedaily-sports"
-    },
-    {
-     "title": "Just 10 minutes of daily exercise could unlock deeper sleep",
-     "link": "https://www.sciencedaily.com/releases/2026/10/261008102721.htm",
-     "source": "sciencedaily-sports"
-    }
-   ],
+   "topic": "smartwatch",
+   "sources": [],
    "baseline": {
     "momentum": null,
-    "recent": 3,
-    "previous": 3,
-    "evidence_30": 3
+    "recent": 5,
+    "previous": 2,
+    "evidence_30": 5
    }
   }
  ]
