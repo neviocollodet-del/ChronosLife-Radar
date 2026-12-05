@@ -2,32 +2,32 @@
  "sector_id": "operations",
  "window_days": 365,
  "data_status": "ok",
- "items_scanned": 24,
+ "items_scanned": 25,
  "items": [
   {
    "topic": "supply chain",
-   "evidence_count": 718,
+   "evidence_count": 717,
    "independent_source_labels": 3,
-   "recent_count": 262,
-   "previous_count": 456,
-   "momentum": -27,
+   "recent_count": 258,
+   "previous_count": 459,
+   "momentum": -28,
    "score_status": "ok"
   },
   {
    "topic": "logistics",
    "evidence_count": 142,
    "independent_source_labels": 2,
-   "recent_count": 56,
-   "previous_count": 86,
-   "momentum": -21,
+   "recent_count": 55,
+   "previous_count": 87,
+   "momentum": -23,
    "score_status": "ok"
   },
   {
    "topic": "warehouse",
-   "evidence_count": 137,
+   "evidence_count": 136,
    "independent_source_labels": 1,
    "recent_count": 59,
-   "previous_count": 78,
+   "previous_count": 77,
    "momentum": null,
    "score_status": "dati insufficienti"
   },
@@ -35,8 +35,8 @@
    "topic": "digital twin",
    "evidence_count": 37,
    "independent_source_labels": 1,
-   "recent_count": 11,
-   "previous_count": 26,
+   "recent_count": 10,
+   "previous_count": 27,
    "momentum": null,
    "score_status": "dati insufficienti"
   },
@@ -64,6 +64,15 @@
    "independent_source_labels": 1,
    "recent_count": 0,
    "previous_count": 2,
+   "momentum": null,
+   "score_status": "dati insufficienti"
+  },
+  {
+   "topic": "ERP",
+   "evidence_count": 1,
+   "independent_source_labels": 1,
+   "recent_count": 1,
+   "previous_count": 0,
    "momentum": null,
    "score_status": "dati insufficienti"
   },

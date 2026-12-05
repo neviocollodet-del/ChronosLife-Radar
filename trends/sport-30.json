@@ -6,11 +6,11 @@
  "items": [
   {
    "topic": "wearable",
-   "evidence_count": 15,
+   "evidence_count": 16,
    "independent_source_labels": 2,
-   "recent_count": 5,
+   "recent_count": 6,
    "previous_count": 10,
-   "momentum": -33,
+   "momentum": -25,
    "score_status": "ok"
   },
   {

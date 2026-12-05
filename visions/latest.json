@@ -1,5 +1,5 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "generated_by": "regole",
  "visions": [
   {
@@ -200,9 +200,9 @@
   {
    "headline": "supply chain: in crescita",
    "facts": [
-    "75 evidenze negli ultimi 45 giorni contro 50 nei 45 precedenti.",
+    "73 evidenze negli ultimi 45 giorni contro 50 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 3.",
-    "Momentum calcolato: +20 (scala da -100 a +100)."
+    "Momentum calcolato: +19 (scala da -100 a +100)."
    ],
    "hypotheses": [
     "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
@@ -256,18 +256,18 @@
     }
    ],
    "baseline": {
-    "momentum": 20,
-    "recent": 75,
+    "momentum": 19,
+    "recent": 73,
     "previous": 50,
-    "evidence_30": 50
+    "evidence_30": 46
    }
   },
   {
    "headline": "wearable: in crescita",
    "facts": [
-    "16 evidenze negli ultimi 45 giorni contro 8 nei 45 precedenti.",
+    "16 evidenze negli ultimi 45 giorni contro 9 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 2.",
-    "Momentum calcolato: +33 (scala da -100 a +100)."
+    "Momentum calcolato: +28 (scala da -100 a +100)."
    ],
    "hypotheses": [
     "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
@@ -301,10 +301,10 @@
     }
    ],
    "baseline": {
-    "momentum": 33,
+    "momentum": 28,
     "recent": 16,
-    "previous": 8,
-    "evidence_30": 15
+    "previous": 9,
+    "evidence_30": 16
    }
   },
   {

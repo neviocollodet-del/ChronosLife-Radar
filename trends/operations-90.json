@@ -2,23 +2,23 @@
  "sector_id": "operations",
  "window_days": 90,
  "data_status": "ok",
- "items_scanned": 24,
+ "items_scanned": 25,
  "items": [
   {
    "topic": "supply chain",
-   "evidence_count": 125,
+   "evidence_count": 123,
    "independent_source_labels": 3,
-   "recent_count": 75,
+   "recent_count": 73,
    "previous_count": 50,
-   "momentum": 20,
+   "momentum": 19,
    "score_status": "ok"
   },
   {
    "topic": "warehouse",
    "evidence_count": 35,
    "independent_source_labels": 1,
-   "recent_count": 23,
-   "previous_count": 12,
+   "recent_count": 22,
+   "previous_count": 13,
    "momentum": null,
    "score_status": "dati insufficienti"
   },
@@ -54,6 +54,15 @@
    "evidence_count": 3,
    "independent_source_labels": 2,
    "recent_count": 3,
+   "previous_count": 0,
+   "momentum": null,
+   "score_status": "dati insufficienti"
+  },
+  {
+   "topic": "ERP",
+   "evidence_count": 1,
+   "independent_source_labels": 1,
+   "recent_count": 1,
    "previous_count": 0,
    "momentum": null,
    "score_status": "dati insufficienti"
