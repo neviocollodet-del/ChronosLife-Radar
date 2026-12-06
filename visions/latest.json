@@ -1,5 +1,5 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "generated_by": "regole",
  "visions": [
   {
@@ -200,9 +200,9 @@
   {
    "headline": "supply chain: in crescita",
    "facts": [
-    "73 evidenze negli ultimi 45 giorni contro 50 nei 45 precedenti.",
+    "71 evidenze negli ultimi 45 giorni contro 53 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 3.",
-    "Momentum calcolato: +19 (scala da -100 a +100)."
+    "Momentum calcolato: +15 (scala da -100 a +100)."
    ],
    "hypotheses": [
     "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
@@ -256,9 +256,9 @@
     }
    ],
    "baseline": {
-    "momentum": 19,
-    "recent": 73,
-    "previous": 50,
+    "momentum": 15,
+    "recent": 71,
+    "previous": 53,
     "evidence_30": 46
    }
   },
@@ -304,7 +304,7 @@
     "momentum": 28,
     "recent": 16,
     "previous": 9,
-    "evidence_30": 16
+    "evidence_30": 14
    }
   },
   {

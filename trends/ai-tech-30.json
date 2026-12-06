@@ -15,19 +15,19 @@
   },
   {
    "topic": "agentic",
-   "evidence_count": 755,
+   "evidence_count": 747,
    "independent_source_labels": 4,
-   "recent_count": 429,
-   "previous_count": 326,
+   "recent_count": 425,
+   "previous_count": 322,
    "momentum": 14,
    "score_status": "ok"
   },
   {
    "topic": "multimodal",
-   "evidence_count": 540,
+   "evidence_count": 539,
    "independent_source_labels": 3,
    "recent_count": 366,
-   "previous_count": 174,
+   "previous_count": 173,
    "momentum": 36,
    "score_status": "ok"
   },
@@ -42,29 +42,29 @@
   },
   {
    "topic": "AI agent",
-   "evidence_count": 297,
+   "evidence_count": 291,
    "independent_source_labels": 3,
-   "recent_count": 150,
-   "previous_count": 147,
-   "momentum": 1,
+   "recent_count": 146,
+   "previous_count": 145,
+   "momentum": 0,
    "score_status": "ok"
   },
   {
    "topic": "robotics",
-   "evidence_count": 208,
+   "evidence_count": 202,
    "independent_source_labels": 3,
-   "recent_count": 107,
-   "previous_count": 101,
-   "momentum": 3,
+   "recent_count": 108,
+   "previous_count": 94,
+   "momentum": 7,
    "score_status": "ok"
   },
   {
    "topic": "humanoid",
    "evidence_count": 174,
    "independent_source_labels": 3,
-   "recent_count": 122,
-   "previous_count": 52,
-   "momentum": 40,
+   "recent_count": 125,
+   "previous_count": 49,
+   "momentum": 44,
    "score_status": "ok"
   },
   {

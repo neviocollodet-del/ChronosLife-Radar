@@ -6,11 +6,11 @@
  "items": [
   {
    "topic": "supply chain",
-   "evidence_count": 123,
+   "evidence_count": 124,
    "independent_source_labels": 3,
-   "recent_count": 73,
-   "previous_count": 50,
-   "momentum": 19,
+   "recent_count": 71,
+   "previous_count": 53,
+   "momentum": 15,
    "score_status": "ok"
   },
   {
@@ -24,11 +24,11 @@
   },
   {
    "topic": "logistics",
-   "evidence_count": 15,
+   "evidence_count": 14,
    "independent_source_labels": 2,
    "recent_count": 7,
-   "previous_count": 8,
-   "momentum": -7,
+   "previous_count": 7,
+   "momentum": 0,
    "score_status": "ok"
   },
   {
