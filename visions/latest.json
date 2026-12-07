@@ -1,11 +1,11 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "generated_by": "regole",
  "visions": [
   {
    "headline": "reasoning: in crescita",
    "facts": [
-    "963 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
+    "1022 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 2.",
     "Momentum calcolato: +100 (scala da -100 a +100)."
    ],
@@ -30,47 +30,47 @@
    "topic": "reasoning",
    "sources": [
     {
-     "title": "Characterizing Latent Reasoning Dynamics in LLMs",
-     "link": "https://arxiv.org/abs/2612.02425",
+     "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+     "link": "https://arxiv.org/abs/2612.06327",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Asymptotic Optimality of $c\\mu$-Rule for LLM Inference Scheduling under Memory Constraint",
-     "link": "https://arxiv.org/abs/2611.04807",
+     "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+     "link": "https://arxiv.org/abs/2612.06351",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Guiding Diffusion Language Models with Denoising Entropy",
-     "link": "https://arxiv.org/abs/2512.21336",
+     "title": "Enhancing Reasoning Reliability in LLMs with Tandem Training: Chess as a Model System",
+     "link": "https://arxiv.org/abs/2612.06546",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "IntegrityBench: Can LLMs Be Trusted as Co-Scientists? A Research Integrity Benchmark",
-     "link": "https://arxiv.org/abs/2608.12345",
+     "title": "MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels",
+     "link": "https://arxiv.org/abs/2612.06667",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Beyond Risky Activities: Bridging the Supervision Gap for Situational Risk Reasoning",
-     "link": "https://arxiv.org/abs/2612.00573",
+     "title": "Search, Edit, and Fold: LLM-Guided MSA Optimization for Protein Conformation Prediction",
+     "link": "https://arxiv.org/abs/2612.06780",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "OpenMedReason: Scientific Reasoning Supervision for Medical Vision-Language Models",
-     "link": "https://arxiv.org/abs/2606.12169",
+     "title": "Reasoning on Demand for Production Multi-Agent Assistants",
+     "link": "https://arxiv.org/abs/2612.06883",
      "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 963,
+    "recent": 1022,
     "previous": 0,
-    "evidence_30": 963
+    "evidence_30": 1022
    }
   },
   {
    "headline": "automation: in crescita",
    "facts": [
-    "71 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
+    "72 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 2.",
     "Momentum calcolato: +100 (scala da -100 a +100)."
    ],
@@ -95,6 +95,11 @@
    "topic": "automation",
    "sources": [
     {
+     "title": "Enhancing 6D Object Pose Estimation in Multi-Category Stacked Scenarios through Scale Normalization",
+     "link": "https://arxiv.org/abs/2311.09269",
+     "source": "arxiv-cs-ai"
+    },
+    {
      "title": "Agentic AI for operating scientific instruments for nanoscale characterization",
      "link": "https://arxiv.org/abs/2608.26198",
      "source": "arxiv-cs-ai"
@@ -118,24 +123,19 @@
      "title": "Software Engineering After Human Comprehension? Review the Checks Instead of Code",
      "link": "https://arxiv.org/abs/2612.01434",
      "source": "arxiv-cs-ai"
-    },
-    {
-     "title": "Bounded Autonomy and Verifiable Safety for Agentic AI Enabled Automation",
-     "link": "https://arxiv.org/abs/2610.08815",
-     "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 71,
+    "recent": 72,
     "previous": 0,
-    "evidence_30": 71
+    "evidence_30": 72
    }
   },
   {
    "headline": "automation: in crescita",
    "facts": [
-    "6 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
+    "7 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 2.",
     "Momentum calcolato: +100 (scala da -100 a +100)."
    ],
@@ -160,6 +160,11 @@
    "topic": "automation",
    "sources": [
     {
+     "title": "How goods-to-person automation helps distributors increase throughput without adding space",
+     "link": "https://www.supplychaindive.com/spons/how-goods-to-person-automation-helps-distributors-increase-throughput-witho/876017/",
+     "source": "supplychaindive"
+    },
+    {
      "title": "Data center development in flux after midterm election results",
      "link": "https://www.manufacturingdive.com/news/data-center-development-in-flux-after-midterm-election-results-rockwell/876118/",
      "source": "manufacturingdive"
@@ -183,24 +188,19 @@
      "title": "How Lego is leveraging automation with its latest Portugal factory",
      "link": "https://www.manufacturingdive.com/news/lego-group-coo-carsten-rasmussen-manufacturing-portugal-virginia/875444/",
      "source": "manufacturingdive"
-    },
-    {
-     "title": "How smart manufacturing is shaping the automotive industry",
-     "link": "https://www.manufacturingdive.com/news/how-smart-manufacturing-reshapes-automotive-industry-rockwell-car/875181/",
-     "source": "manufacturingdive"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 6,
+    "recent": 7,
     "previous": 0,
-    "evidence_30": 6
+    "evidence_30": 7
    }
   },
   {
    "headline": "supply chain: in crescita",
    "facts": [
-    "71 evidenze negli ultimi 45 giorni contro 53 nei 45 precedenti.",
+    "73 evidenze negli ultimi 45 giorni contro 54 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 3.",
     "Momentum calcolato: +15 (scala da -100 a +100)."
    ],
@@ -225,6 +225,16 @@
    "topic": "supply chain",
    "sources": [
     {
+     "title": "Mars inks California solar deal to cut supply chain emissions",
+     "link": "https://www.supplychaindive.com/news/mars-inks-california-solar-deal-to-cut-supply-chain-emissions/876482/",
+     "source": "supplychaindive"
+    },
+    {
+     "title": "Earlier Lunar New Year could squeeze supply chains in Q1",
+     "link": "https://www.supplychaindive.com/news/earlier-lunar-new-year-could-squeeze-supply-chains-in-q1/876095/",
+     "source": "supplychaindive"
+    },
+    {
      "title": "Shein faces $100M FTC settlement over supply chain, cotton-origin claims",
      "link": "https://www.supplychaindive.com/news/shein-faces-100m-ftc-settlement-over-supply-chain-cotton-origin-claims/876225/",
      "source": "supplychaindive"
@@ -243,23 +253,13 @@
      "title": "Airbus to sell US space unit to Cerberus Capital Management",
      "link": "https://www.manufacturingdive.com/news/airbus-cerberus-capital-management-us-space-systems-business-m-a/875803/",
      "source": "manufacturingdive"
-    },
-    {
-     "title": "Navigating uncertainty: How to improve supply chain resilience in 2027",
-     "link": "https://www.supplychaindive.com/spons/navigating-uncertainty-how-to-improve-supply-chain-resilience-in-2027/875575/",
-     "source": "supplychaindive"
-    },
-    {
-     "title": "PETA alleges animal abuse in PepsiCo’s supply chain",
-     "link": "https://www.supplychaindive.com/news/peta-alleges-animal-abuse-in-pepsicos-supply-chain/875654/",
-     "source": "supplychaindive"
     }
    ],
    "baseline": {
     "momentum": 15,
-    "recent": 71,
-    "previous": 53,
-    "evidence_30": 46
+    "recent": 73,
+    "previous": 54,
+    "evidence_30": 47
    }
   },
   {
@@ -304,7 +304,7 @@
     "momentum": 28,
     "recent": 16,
     "previous": 9,
-    "evidence_30": 14
+    "evidence_30": 13
    }
   },
   {
