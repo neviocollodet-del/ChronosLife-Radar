@@ -1,11 +1,11 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "generated_by": "regole",
  "visions": [
   {
    "headline": "reasoning: in crescita",
    "facts": [
-    "1022 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
+    "1163 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 2.",
     "Momentum calcolato: +100 (scala da -100 a +100)."
    ],
@@ -30,47 +30,47 @@
    "topic": "reasoning",
    "sources": [
     {
-     "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-     "link": "https://arxiv.org/abs/2612.06327",
+     "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
+     "link": "https://arxiv.org/abs/2612.08013",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
-     "link": "https://arxiv.org/abs/2612.06351",
+     "title": "Benchmarking Exploration Hacking Propensity in Frontier LLMs",
+     "link": "https://arxiv.org/abs/2612.08322",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Enhancing Reasoning Reliability in LLMs with Tandem Training: Chess as a Model System",
-     "link": "https://arxiv.org/abs/2612.06546",
+     "title": "Synthetic Generation Of Formal-Informal Pairs For Autoformalization Evaluation",
+     "link": "https://arxiv.org/abs/2612.08350",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels",
-     "link": "https://arxiv.org/abs/2612.06667",
+     "title": "SLM Reasons, LLM Advises: A Cost-Efficient Collaborative Reasoning Framework",
+     "link": "https://arxiv.org/abs/2612.08353",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Search, Edit, and Fold: LLM-Guided MSA Optimization for Protein Conformation Prediction",
-     "link": "https://arxiv.org/abs/2612.06780",
+     "title": "Autoformalization as Knowledge Engineering: Towards Agents That Formalize Their World Models",
+     "link": "https://arxiv.org/abs/2612.08419",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Reasoning on Demand for Production Multi-Agent Assistants",
-     "link": "https://arxiv.org/abs/2612.06883",
+     "title": "DeepWork: A Four-Tier Live-Browser Enterprise Benchmark and Forkable RL Gym",
+     "link": "https://arxiv.org/abs/2612.08483",
      "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 1022,
+    "recent": 1163,
     "previous": 0,
-    "evidence_30": 1022
+    "evidence_30": 1163
    }
   },
   {
-   "headline": "automation: in crescita",
+   "headline": "RAG: in crescita",
    "facts": [
-    "72 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
+    "96 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 2.",
     "Momentum calcolato: +100 (scala da -100 a +100)."
    ],
@@ -92,50 +92,50 @@
    "generated_by": "regole",
    "sector_id": "ai-tech",
    "sector_name": "AI e tecnologia",
-   "topic": "automation",
+   "topic": "RAG",
    "sources": [
     {
-     "title": "Enhancing 6D Object Pose Estimation in Multi-Category Stacked Scenarios through Scale Normalization",
-     "link": "https://arxiv.org/abs/2311.09269",
+     "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
+     "link": "https://arxiv.org/abs/2612.08013",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Agentic AI for operating scientific instruments for nanoscale characterization",
-     "link": "https://arxiv.org/abs/2608.26198",
+     "title": "MuR2: Mutually Guided Retrieval and Reasoning in GraphRAG for Knowledge Graph Question Answering",
+     "link": "https://arxiv.org/abs/2612.10481",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "SAGE-LabBench: A Hierarchical Benchmark for Bimanual Manipulation in Scientific Laboratory Workflows",
-     "link": "https://arxiv.org/abs/2612.01851",
-     "source": "arxiv-cs-ro"
-    },
-    {
-     "title": "An Empirical Study of Vulnerability Localization with Third-Party Reports",
-     "link": "https://arxiv.org/abs/2612.00291",
+     "title": "Automating Low-Code RAG Agent Service Operations through Diagnosis and Improvement Guidance",
+     "link": "https://arxiv.org/abs/2612.08102",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Physical Coding for Brownfield Laboratory Automation with Multi-Modal Agentic Mobile AI Robot",
-     "link": "https://arxiv.org/abs/2612.00384",
+     "title": "Livelock in the Agent Harness: Delegation-Induced Liveness Failure in LLM Systems",
+     "link": "https://arxiv.org/abs/2612.09306",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Software Engineering After Human Comprehension? Review the Checks Instead of Code",
-     "link": "https://arxiv.org/abs/2612.01434",
+     "title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
+     "link": "https://arxiv.org/abs/2612.09588",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "When Evidence Metrics Disagree? Controlled Evaluation of Budgeted Multi-Hop Question Answering",
+     "link": "https://arxiv.org/abs/2612.09880",
      "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 72,
+    "recent": 96,
     "previous": 0,
-    "evidence_30": 72
+    "evidence_30": 96
    }
   },
   {
    "headline": "automation: in crescita",
    "facts": [
-    "7 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
+    "8 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 2.",
     "Momentum calcolato: +100 (scala da -100 a +100)."
    ],
@@ -159,6 +159,11 @@
    "sector_name": "Industria e Operations",
    "topic": "automation",
    "sources": [
+    {
+     "title": "Physical AI funding surged in 2026, driven by Bezos’ Prometheus startup",
+     "link": "https://www.manufacturingdive.com/news/physical-ai-funding-surge-2026-bezos-prometheus-startup/876554/",
+     "source": "manufacturingdive"
+    },
     {
      "title": "How goods-to-person automation helps distributors increase throughput without adding space",
      "link": "https://www.supplychaindive.com/spons/how-goods-to-person-automation-helps-distributors-increase-throughput-witho/876017/",
@@ -183,26 +188,21 @@
      "title": "From PLCs to AI: How Rockwell Automation is evolving in the digital age",
      "link": "https://www.manufacturingdive.com/news/how-rockwell-automation-evolving-digital-age-plcs-ai-orchestration/875468/",
      "source": "manufacturingdive"
-    },
-    {
-     "title": "How Lego is leveraging automation with its latest Portugal factory",
-     "link": "https://www.manufacturingdive.com/news/lego-group-coo-carsten-rasmussen-manufacturing-portugal-virginia/875444/",
-     "source": "manufacturingdive"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 7,
+    "recent": 8,
     "previous": 0,
-    "evidence_30": 7
+    "evidence_30": 8
    }
   },
   {
    "headline": "supply chain: in crescita",
    "facts": [
-    "73 evidenze negli ultimi 45 giorni contro 54 nei 45 precedenti.",
+    "72 evidenze negli ultimi 45 giorni contro 55 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 3.",
-    "Momentum calcolato: +15 (scala da -100 a +100)."
+    "Momentum calcolato: +13 (scala da -100 a +100)."
    ],
    "hypotheses": [
     "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
@@ -224,6 +224,11 @@
    "sector_name": "Industria e Operations",
    "topic": "supply chain",
    "sources": [
+    {
+     "title": "5 trends shaping today’s restaurant supply chains",
+     "link": "https://www.supplychaindive.com/news/5-trends-shaping-todays-restaurant-supply-chains/876373/",
+     "source": "supplychaindive"
+    },
     {
      "title": "Mars inks California solar deal to cut supply chain emissions",
      "link": "https://www.supplychaindive.com/news/mars-inks-california-solar-deal-to-cut-supply-chain-emissions/876482/",
@@ -248,18 +253,13 @@
      "title": "Dole Packaged Foods to close plants to streamline supply chain",
      "link": "https://www.supplychaindive.com/news/dole-packaged-foods-to-close-plants-to-streamline-supply-chain/875932/",
      "source": "supplychaindive"
-    },
-    {
-     "title": "Airbus to sell US space unit to Cerberus Capital Management",
-     "link": "https://www.manufacturingdive.com/news/airbus-cerberus-capital-management-us-space-systems-business-m-a/875803/",
-     "source": "manufacturingdive"
     }
    ],
    "baseline": {
-    "momentum": 15,
-    "recent": 73,
-    "previous": 54,
-    "evidence_30": 47
+    "momentum": 13,
+    "recent": 72,
+    "previous": 55,
+    "evidence_30": 48
    }
   },
   {
@@ -304,7 +304,7 @@
     "momentum": 28,
     "recent": 16,
     "previous": 9,
-    "evidence_30": 13
+    "evidence_30": 11
    }
   },
   {

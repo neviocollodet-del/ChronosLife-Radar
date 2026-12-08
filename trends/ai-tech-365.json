@@ -2,97 +2,97 @@
  "sector_id": "ai-tech",
  "window_days": 365,
  "data_status": "ok",
- "items_scanned": 2490,
+ "items_scanned": 2834,
  "items": [
   {
    "topic": "agentic",
-   "evidence_count": 4239,
+   "evidence_count": 4312,
    "independent_source_labels": 4,
-   "recent_count": 2219,
-   "previous_count": 2020,
-   "momentum": 5,
+   "recent_count": 2285,
+   "previous_count": 2027,
+   "momentum": 6,
    "score_status": "ok"
   },
   {
    "topic": "AI agent",
-   "evidence_count": 3566,
+   "evidence_count": 3583,
    "independent_source_labels": 4,
-   "recent_count": 1588,
-   "previous_count": 1978,
+   "recent_count": 1596,
+   "previous_count": 1987,
    "momentum": -11,
    "score_status": "ok"
   },
   {
    "topic": "reasoning",
-   "evidence_count": 1024,
+   "evidence_count": 1165,
    "independent_source_labels": 3,
-   "recent_count": 1022,
+   "recent_count": 1163,
    "previous_count": 2,
    "momentum": 100,
    "score_status": "ok"
   },
   {
    "topic": "multimodal",
-   "evidence_count": 860,
+   "evidence_count": 942,
    "independent_source_labels": 4,
-   "recent_count": 667,
+   "recent_count": 749,
    "previous_count": 193,
-   "momentum": 55,
+   "momentum": 59,
    "score_status": "ok"
   },
   {
    "topic": "robotics",
-   "evidence_count": 691,
+   "evidence_count": 717,
    "independent_source_labels": 4,
-   "recent_count": 447,
-   "previous_count": 244,
-   "momentum": 29,
+   "recent_count": 470,
+   "previous_count": 247,
+   "momentum": 31,
    "score_status": "ok"
   },
   {
    "topic": "fine-tuning",
-   "evidence_count": 666,
+   "evidence_count": 711,
    "independent_source_labels": 4,
-   "recent_count": 489,
-   "previous_count": 177,
-   "momentum": 47,
+   "recent_count": 533,
+   "previous_count": 178,
+   "momentum": 50,
    "score_status": "ok"
   },
   {
    "topic": "humanoid",
-   "evidence_count": 473,
+   "evidence_count": 500,
    "independent_source_labels": 3,
-   "recent_count": 316,
-   "previous_count": 157,
-   "momentum": 34,
+   "recent_count": 342,
+   "previous_count": 158,
+   "momentum": 37,
    "score_status": "ok"
   },
   {
    "topic": "RAG",
-   "evidence_count": 82,
-   "independent_source_labels": 1,
-   "recent_count": 82,
+   "evidence_count": 96,
+   "independent_source_labels": 2,
+   "recent_count": 96,
    "previous_count": 0,
-   "momentum": null,
-   "score_status": "dati insufficienti"
+   "momentum": 100,
+   "score_status": "ok"
   },
   {
    "topic": "automation",
-   "evidence_count": 72,
+   "evidence_count": 80,
    "independent_source_labels": 2,
-   "recent_count": 72,
+   "recent_count": 80,
    "previous_count": 0,
    "momentum": 100,
    "score_status": "ok"
   },
   {
    "topic": "open-source model",
-   "evidence_count": 59,
-   "independent_source_labels": 1,
-   "recent_count": 29,
+   "evidence_count": 60,
+   "independent_source_labels": 2,
+   "recent_count": 30,
    "previous_count": 30,
-   "momentum": null,
-   "score_status": "dati insufficienti"
+   "momentum": 0,
+   "score_status": "ok"
   }
  ]
 }
