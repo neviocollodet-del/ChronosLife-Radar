@@ -3,27 +3,27 @@
   {
    "a": "multimodal",
    "b": "reasoning",
-   "count": 150
+   "count": 159
   },
   {
    "a": "agentic",
    "b": "reasoning",
-   "count": 130
+   "count": 137
   },
   {
    "a": "fine-tuning",
    "b": "reasoning",
-   "count": 80
+   "count": 83
   },
   {
    "a": "agentic",
    "b": "multimodal",
-   "count": 53
+   "count": 55
   },
   {
    "a": "fine-tuning",
    "b": "multimodal",
-   "count": 24
+   "count": 26
   },
   {
    "a": "agentic",
@@ -33,32 +33,32 @@
   {
    "a": "RAG",
    "b": "reasoning",
+   "count": 20
+  },
+  {
+   "a": "agentic",
+   "b": "fine-tuning",
+   "count": 20
+  },
+  {
+   "a": "RAG",
+   "b": "agentic",
    "count": 19
+  },
+  {
+   "a": "multimodal",
+   "b": "robotics",
+   "count": 18
+  },
+  {
+   "a": "reasoning",
+   "b": "robotics",
+   "count": 18
   },
   {
    "a": "agentic",
    "b": "automation",
    "count": 17
-  },
-  {
-   "a": "agentic",
-   "b": "fine-tuning",
-   "count": 17
-  },
-  {
-   "a": "RAG",
-   "b": "agentic",
-   "count": 16
-  },
-  {
-   "a": "multimodal",
-   "b": "robotics",
-   "count": 16
-  },
-  {
-   "a": "reasoning",
-   "b": "robotics",
-   "count": 16
   },
   {
    "a": "humanoid",
@@ -73,36 +73,36 @@
   {
    "a": "humanoid",
    "b": "reasoning",
-   "count": 12
+   "count": 13
   },
   {
    "a": "agentic",
    "b": "humanoid",
-   "count": 11
-  },
-  {
-   "a": "AI agent",
-   "b": "reasoning",
-   "count": 9
+   "count": 12
   },
   {
    "a": "RAG",
    "b": "multimodal",
+   "count": 10
+  },
+  {
+   "a": "AI agent",
+   "b": "reasoning",
    "count": 9
   },
   {
    "a": "automation",
    "b": "robotics",
-   "count": 8
-  },
-  {
-   "a": "AI agent",
-   "b": "agentic",
-   "count": 6
+   "count": 9
   },
   {
    "a": "automation",
    "b": "reasoning",
+   "count": 7
+  },
+  {
+   "a": "AI agent",
+   "b": "agentic",
    "count": 6
   },
   {
@@ -121,9 +121,9 @@
    "count": 2
   },
   {
-   "a": "AI agent",
-   "b": "automation",
-   "count": 1
+   "a": "automation",
+   "b": "fine-tuning",
+   "count": 2
   }
  ],
  "operations": [

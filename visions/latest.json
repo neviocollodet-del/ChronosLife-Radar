@@ -1,11 +1,11 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "generated_by": "regole",
  "visions": [
   {
    "headline": "reasoning: in crescita",
    "facts": [
-    "1163 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
+    "1232 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 2.",
     "Momentum calcolato: +100 (scala da -100 a +100)."
    ],
@@ -30,47 +30,47 @@
    "topic": "reasoning",
    "sources": [
     {
-     "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
-     "link": "https://arxiv.org/abs/2612.08013",
+     "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LL",
+     "link": "https://arxiv.org/abs/2612.11826",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Benchmarking Exploration Hacking Propensity in Frontier LLMs",
-     "link": "https://arxiv.org/abs/2612.08322",
+     "title": "Decision Models Are Fast but Lenient Judges",
+     "link": "https://arxiv.org/abs/2612.12159",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Synthetic Generation Of Formal-Informal Pairs For Autoformalization Evaluation",
-     "link": "https://arxiv.org/abs/2612.08350",
+     "title": "Seeing the Conflict, Choosing Wrong: Diagnosing Explicit Reasoning Under Multimodal Knowledge Conflict",
+     "link": "https://arxiv.org/abs/2612.12306",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "SLM Reasons, LLM Advises: A Cost-Efficient Collaborative Reasoning Framework",
-     "link": "https://arxiv.org/abs/2612.08353",
+     "title": "Demand-Aware Visual-Token Transmission for Multi-User Wireless-Edge VLM Inference",
+     "link": "https://arxiv.org/abs/2612.12334",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Autoformalization as Knowledge Engineering: Towards Agents That Formalize Their World Models",
-     "link": "https://arxiv.org/abs/2612.08419",
+     "title": "Flexible Neurosymbolic Inference via Multiple Bayesian Network Factorizations",
+     "link": "https://arxiv.org/abs/2612.12455",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "DeepWork: A Four-Tier Live-Browser Enterprise Benchmark and Forkable RL Gym",
-     "link": "https://arxiv.org/abs/2612.08483",
+     "title": "Shortening Reasoning Traces in Quantized Models via Risk-Adaptive Probe Scheduling",
+     "link": "https://arxiv.org/abs/2612.12491",
      "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 1163,
+    "recent": 1232,
     "previous": 0,
-    "evidence_30": 1163
+    "evidence_30": 1232
    }
   },
   {
    "headline": "RAG: in crescita",
    "facts": [
-    "96 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
+    "102 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 2.",
     "Momentum calcolato: +100 (scala da -100 a +100)."
    ],
@@ -95,41 +95,41 @@
    "topic": "RAG",
    "sources": [
     {
-     "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
-     "link": "https://arxiv.org/abs/2612.08013",
+     "title": "NeuroLens: An Evidence-Grounded, Self-Updating Retrieval-Augmented Generation Workbench for Parkinson's Disease Literature",
+     "link": "https://arxiv.org/abs/2612.12791",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "MuR2: Mutually Guided Retrieval and Reasoning in GraphRAG for Knowledge Graph Question Answering",
-     "link": "https://arxiv.org/abs/2612.10481",
+     "title": "Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG",
+     "link": "https://arxiv.org/abs/2612.11788",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Automating Low-Code RAG Agent Service Operations through Diagnosis and Improvement Guidance",
-     "link": "https://arxiv.org/abs/2612.08102",
+     "title": "Poisoning Multimodal RAG Through Visual Content Alone: Attacks, Analysis, and Defenses",
+     "link": "https://arxiv.org/abs/2612.12639",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Livelock in the Agent Harness: Delegation-Induced Liveness Failure in LLM Systems",
-     "link": "https://arxiv.org/abs/2612.09306",
+     "title": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
+     "link": "https://arxiv.org/abs/2612.13150",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
-     "link": "https://arxiv.org/abs/2612.09588",
+     "title": "Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model ",
+     "link": "https://arxiv.org/abs/2612.13449",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "When Evidence Metrics Disagree? Controlled Evaluation of Budgeted Multi-Hop Question Answering",
-     "link": "https://arxiv.org/abs/2612.09880",
+     "title": "Matryoshka Hash Representations for Model-Aware Compact Semantic Retrieval",
+     "link": "https://arxiv.org/abs/2609.07276",
      "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 96,
+    "recent": 102,
     "previous": 0,
-    "evidence_30": 96
+    "evidence_30": 102
    }
   },
   {
@@ -200,9 +200,9 @@
   {
    "headline": "supply chain: in crescita",
    "facts": [
-    "72 evidenze negli ultimi 45 giorni contro 55 nei 45 precedenti.",
+    "75 evidenze negli ultimi 45 giorni contro 53 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 3.",
-    "Momentum calcolato: +13 (scala da -100 a +100)."
+    "Momentum calcolato: +17 (scala da -100 a +100)."
    ],
    "hypotheses": [
     "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
@@ -225,6 +225,16 @@
    "topic": "supply chain",
    "sources": [
     {
+     "title": "Boeing supplier raises $960M, plans engineering platform buildout",
+     "link": "https://www.manufacturingdive.com/news/amca-960m-funding-engineering-platform-supply-chain-tobyhanna-u-s-army/876725/",
+     "source": "manufacturingdive"
+    },
+    {
+     "title": "CBP’s looming import rule change sparks concern among supply chain stakeholders",
+     "link": "https://www.supplychaindive.com/news/cbps-looming-import-rule-change-sparks-concern-among-supply-chain-stakehol/876706/",
+     "source": "supplychaindive"
+    },
+    {
      "title": "5 trends shaping today’s restaurant supply chains",
      "link": "https://www.supplychaindive.com/news/5-trends-shaping-todays-restaurant-supply-chains/876373/",
      "source": "supplychaindive"
@@ -243,31 +253,21 @@
      "title": "Shein faces $100M FTC settlement over supply chain, cotton-origin claims",
      "link": "https://www.supplychaindive.com/news/shein-faces-100m-ftc-settlement-over-supply-chain-cotton-origin-claims/876225/",
      "source": "supplychaindive"
-    },
-    {
-     "title": "Nvidia partners with colleges, universities to develop training courses",
-     "link": "https://www.manufacturingdive.com/news/nvidia-data-center-course-work-training-supply-chain-jobs/875965/",
-     "source": "manufacturingdive"
-    },
-    {
-     "title": "Dole Packaged Foods to close plants to streamline supply chain",
-     "link": "https://www.supplychaindive.com/news/dole-packaged-foods-to-close-plants-to-streamline-supply-chain/875932/",
-     "source": "supplychaindive"
     }
    ],
    "baseline": {
-    "momentum": 13,
-    "recent": 72,
-    "previous": 55,
-    "evidence_30": 48
+    "momentum": 17,
+    "recent": 75,
+    "previous": 53,
+    "evidence_30": 51
    }
   },
   {
    "headline": "wearable: in crescita",
    "facts": [
-    "16 evidenze negli ultimi 45 giorni contro 9 nei 45 precedenti.",
+    "16 evidenze negli ultimi 45 giorni contro 8 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 2.",
-    "Momentum calcolato: +28 (scala da -100 a +100)."
+    "Momentum calcolato: +33 (scala da -100 a +100)."
    ],
    "hypotheses": [
     "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
@@ -301,10 +301,10 @@
     }
    ],
    "baseline": {
-    "momentum": 28,
+    "momentum": 33,
     "recent": 16,
-    "previous": 9,
-    "evidence_30": 11
+    "previous": 8,
+    "evidence_30": 10
    }
   },
   {
