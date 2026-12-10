@@ -1,11 +1,11 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "generated_by": "regole",
  "visions": [
   {
    "headline": "reasoning: in crescita",
    "facts": [
-    "1232 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
+    "1280 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 2.",
     "Momentum calcolato: +100 (scala da -100 a +100)."
    ],
@@ -30,47 +30,47 @@
    "topic": "reasoning",
    "sources": [
     {
-     "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LL",
-     "link": "https://arxiv.org/abs/2612.11826",
+     "title": "Anymotion: A Dataset, Benchmark, and Baseline for Controllable Human Motion Editing",
+     "link": "https://arxiv.org/abs/2612.14282",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Decision Models Are Fast but Lenient Judges",
-     "link": "https://arxiv.org/abs/2612.12159",
+     "title": "Find the Structure, Solve the PDE: Autonomous Reasoning in High Dimensions",
+     "link": "https://arxiv.org/abs/2612.14471",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Seeing the Conflict, Choosing Wrong: Diagnosing Explicit Reasoning Under Multimodal Knowledge Conflict",
-     "link": "https://arxiv.org/abs/2612.12306",
+     "title": "Residual Thinking Injection: Rethinking Soft Token Signals for LLM Reasoning Enhancement",
+     "link": "https://arxiv.org/abs/2612.14564",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Demand-Aware Visual-Token Transmission for Multi-User Wireless-Edge VLM Inference",
-     "link": "https://arxiv.org/abs/2612.12334",
+     "title": "See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving",
+     "link": "https://arxiv.org/abs/2612.14725",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Flexible Neurosymbolic Inference via Multiple Bayesian Network Factorizations",
-     "link": "https://arxiv.org/abs/2612.12455",
+     "title": "Verification of Thoughts: Leveraging Intermediate Thoughts for Unsupervised LLM Output Verification",
+     "link": "https://arxiv.org/abs/2612.14731",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Shortening Reasoning Traces in Quantized Models via Risk-Adaptive Probe Scheduling",
-     "link": "https://arxiv.org/abs/2612.12491",
+     "title": "AgentApp: Bridging Personalized and Collective Patterns for Mobile App Usage Prediction via Collaborative LLM Agents",
+     "link": "https://arxiv.org/abs/2612.14827",
      "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 1232,
+    "recent": 1280,
     "previous": 0,
-    "evidence_30": 1232
+    "evidence_30": 1280
    }
   },
   {
    "headline": "RAG: in crescita",
    "facts": [
-    "102 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
+    "111 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 2.",
     "Momentum calcolato: +100 (scala da -100 a +100)."
    ],
@@ -95,41 +95,41 @@
    "topic": "RAG",
    "sources": [
     {
-     "title": "NeuroLens: An Evidence-Grounded, Self-Updating Retrieval-Augmented Generation Workbench for Parkinson's Disease Literature",
-     "link": "https://arxiv.org/abs/2612.12791",
+     "title": "Aldebaran: Algorithm-system Co-design via Micro-cluster Balancing and Adaptive Query Searching for Retrieval-Augmented Generation",
+     "link": "https://arxiv.org/abs/2612.13965",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG",
-     "link": "https://arxiv.org/abs/2612.11788",
+     "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontolog",
+     "link": "https://arxiv.org/abs/2612.14093",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Poisoning Multimodal RAG Through Visual Content Alone: Attacks, Analysis, and Defenses",
-     "link": "https://arxiv.org/abs/2612.12639",
+     "title": "GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding",
+     "link": "https://arxiv.org/abs/2612.14382",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
-     "link": "https://arxiv.org/abs/2612.13150",
+     "title": "Verification of Thoughts: Leveraging Intermediate Thoughts for Unsupervised LLM Output Verification",
+     "link": "https://arxiv.org/abs/2612.14731",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model ",
-     "link": "https://arxiv.org/abs/2612.13449",
+     "title": "Information-Extraction Enhanced Retrieval-Augmented Generation for Input-Query Determination of Surgical Risk Calculation Tools",
+     "link": "https://arxiv.org/abs/2612.14857",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Matryoshka Hash Representations for Model-Aware Compact Semantic Retrieval",
-     "link": "https://arxiv.org/abs/2609.07276",
+     "title": "RadXAI: Evidence-Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data",
+     "link": "https://arxiv.org/abs/2612.14150",
      "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 102,
+    "recent": 111,
     "previous": 0,
-    "evidence_30": 102
+    "evidence_30": 111
    }
   },
   {
@@ -198,11 +198,11 @@
    }
   },
   {
-   "headline": "supply chain: in crescita",
+   "headline": "logistics: in crescita",
    "facts": [
-    "75 evidenze negli ultimi 45 giorni contro 53 nei 45 precedenti.",
-    "Fonti distinte che ne parlano: 3.",
-    "Momentum calcolato: +17 (scala da -100 a +100)."
+    "8 evidenze negli ultimi 45 giorni contro 6 nei 45 precedenti.",
+    "Fonti distinte che ne parlano: 2.",
+    "Momentum calcolato: +14 (scala da -100 a +100)."
    ],
    "hypotheses": [
     "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
@@ -222,44 +222,34 @@
    "generated_by": "regole",
    "sector_id": "operations",
    "sector_name": "Industria e Operations",
-   "topic": "supply chain",
+   "topic": "logistics",
    "sources": [
     {
-     "title": "Boeing supplier raises $960M, plans engineering platform buildout",
-     "link": "https://www.manufacturingdive.com/news/amca-960m-funding-engineering-platform-supply-chain-tobyhanna-u-s-army/876725/",
-     "source": "manufacturingdive"
-    },
-    {
-     "title": "CBP’s looming import rule change sparks concern among supply chain stakeholders",
-     "link": "https://www.supplychaindive.com/news/cbps-looming-import-rule-change-sparks-concern-among-supply-chain-stakehol/876706/",
+     "title": "Victoria’s Secret freight costs rise as some logistics go in-house",
+     "link": "https://www.supplychaindive.com/news/victorias-secret-freight-costs-rise-as-some-logistics-go-in-house/876729/",
      "source": "supplychaindive"
     },
     {
-     "title": "5 trends shaping today’s restaurant supply chains",
-     "link": "https://www.supplychaindive.com/news/5-trends-shaping-todays-restaurant-supply-chains/876373/",
+     "title": "Molson Coors, Primo Brands use fuel hedging to tackle logistics costs",
+     "link": "https://www.supplychaindive.com/news/molson-coors-primo-brands-use-fuel-hedging-to-tackle-logistics-costs/875552/",
      "source": "supplychaindive"
     },
     {
-     "title": "Mars inks California solar deal to cut supply chain emissions",
-     "link": "https://www.supplychaindive.com/news/mars-inks-california-solar-deal-to-cut-supply-chain-emissions/876482/",
+     "title": "How Home Depot built the missing logistics piece for its Pro business",
+     "link": "https://www.supplychaindive.com/news/how-home-depot-built-the-missing-logistics-piece-for-its-pro-business/874331/",
      "source": "supplychaindive"
     },
     {
-     "title": "Earlier Lunar New Year could squeeze supply chains in Q1",
-     "link": "https://www.supplychaindive.com/news/earlier-lunar-new-year-could-squeeze-supply-chains-in-q1/876095/",
-     "source": "supplychaindive"
-    },
-    {
-     "title": "Shein faces $100M FTC settlement over supply chain, cotton-origin claims",
-     "link": "https://www.supplychaindive.com/news/shein-faces-100m-ftc-settlement-over-supply-chain-cotton-origin-claims/876225/",
+     "title": "Amazon to expand fuel and logistics surcharge to more services",
+     "link": "https://www.supplychaindive.com/news/amazon-to-expand-fuel-and-logistics-surcharge-to-more-services/874693/",
      "source": "supplychaindive"
     }
    ],
    "baseline": {
-    "momentum": 17,
-    "recent": 75,
-    "previous": 53,
-    "evidence_30": 51
+    "momentum": 14,
+    "recent": 8,
+    "previous": 6,
+    "evidence_30": 6
    }
   },
   {
@@ -304,7 +294,7 @@
     "momentum": 33,
     "recent": 16,
     "previous": 8,
-    "evidence_30": 10
+    "evidence_30": 9
    }
   },
   {

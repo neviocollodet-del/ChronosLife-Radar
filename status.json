@@ -1,11 +1,11 @@
 {
- "updated": 1796839005,
+ "updated": 1796931858,
  "sources": {
-  "arxiv-cs-ai": 120,
-  "arxiv-cs-ro": 46,
+  "arxiv-cs-ai": 95,
+  "arxiv-cs-ro": 42,
   "huggingface-blog": 36,
   "supplychaindive": 1,
-  "manufacturingdive": 1,
+  "manufacturingdive": 0,
   "dcrainmaker": 0,
   "sciencedaily-sports": 0,
   "hackernews": {
