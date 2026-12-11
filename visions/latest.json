@@ -1,11 +1,11 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "generated_by": "regole",
  "visions": [
   {
    "headline": "reasoning: in crescita",
    "facts": [
-    "1280 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
+    "1330 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 2.",
     "Momentum calcolato: +100 (scala da -100 a +100)."
    ],
@@ -30,47 +30,47 @@
    "topic": "reasoning",
    "sources": [
     {
-     "title": "Anymotion: A Dataset, Benchmark, and Baseline for Controllable Human Motion Editing",
-     "link": "https://arxiv.org/abs/2612.14282",
+     "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
+     "link": "https://arxiv.org/abs/2612.15896",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Find the Structure, Solve the PDE: Autonomous Reasoning in High Dimensions",
-     "link": "https://arxiv.org/abs/2612.14471",
+     "title": "MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning",
+     "link": "https://arxiv.org/abs/2612.15968",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Residual Thinking Injection: Rethinking Soft Token Signals for LLM Reasoning Enhancement",
-     "link": "https://arxiv.org/abs/2612.14564",
+     "title": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
+     "link": "https://arxiv.org/abs/2612.16090",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving",
-     "link": "https://arxiv.org/abs/2612.14725",
+     "title": "DTBrain: A Seven-Faculty Cognitive Substrate, Multi-Faculty Derivation, and Self-Model Architecture for Sovereign Digital Twins",
+     "link": "https://arxiv.org/abs/2612.16502",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Verification of Thoughts: Leveraging Intermediate Thoughts for Unsupervised LLM Output Verification",
-     "link": "https://arxiv.org/abs/2612.14731",
+     "title": "Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling",
+     "link": "https://arxiv.org/abs/2612.16509",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "AgentApp: Bridging Personalized and Collective Patterns for Mobile App Usage Prediction via Collaborative LLM Agents",
-     "link": "https://arxiv.org/abs/2612.14827",
+     "title": "MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking",
+     "link": "https://arxiv.org/abs/2612.16618",
      "source": "arxiv-cs-ai"
     }
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 1280,
+    "recent": 1330,
     "previous": 0,
-    "evidence_30": 1280
+    "evidence_30": 1330
    }
   },
   {
    "headline": "RAG: in crescita",
    "facts": [
-    "111 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
+    "114 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 2.",
     "Momentum calcolato: +100 (scala da -100 a +100)."
    ],
@@ -95,28 +95,28 @@
    "topic": "RAG",
    "sources": [
     {
-     "title": "Aldebaran: Algorithm-system Co-design via Micro-cluster Balancing and Adaptive Query Searching for Retrieval-Augmented Generation",
-     "link": "https://arxiv.org/abs/2612.13965",
+     "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+     "link": "https://arxiv.org/abs/2612.16400",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontolog",
-     "link": "https://arxiv.org/abs/2612.14093",
+     "title": "Beyond Speedups: Capability, Correctness, and Coverage in Agentic Kernel Generation",
+     "link": "https://arxiv.org/abs/2612.15895",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding",
-     "link": "https://arxiv.org/abs/2612.14382",
+     "title": "A Four-Layer Neurosymbolic Hyperontology Architecture for Local Retrieval-Augmented Generation: Integrating Syntactic n-Grams, Soft Cosine S",
+     "link": "https://arxiv.org/abs/2612.16054",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Verification of Thoughts: Leveraging Intermediate Thoughts for Unsupervised LLM Output Verification",
-     "link": "https://arxiv.org/abs/2612.14731",
+     "title": "Pointing the Way, Hiding the Destination: Practical Private Dense Retrieval at Scale",
+     "link": "https://arxiv.org/abs/2608.25735",
      "source": "arxiv-cs-ai"
     },
     {
-     "title": "Information-Extraction Enhanced Retrieval-Augmented Generation for Input-Query Determination of Surgical Risk Calculation Tools",
-     "link": "https://arxiv.org/abs/2612.14857",
+     "title": "DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation",
+     "link": "https://arxiv.org/abs/2612.15364",
      "source": "arxiv-cs-ai"
     },
     {
@@ -127,9 +127,9 @@
    ],
    "baseline": {
     "momentum": 100,
-    "recent": 111,
+    "recent": 114,
     "previous": 0,
-    "evidence_30": 111
+    "evidence_30": 114
    }
   },
   {
@@ -198,11 +198,11 @@
    }
   },
   {
-   "headline": "logistics: in crescita",
+   "headline": "warehouse: in crescita",
    "facts": [
-    "8 evidenze negli ultimi 45 giorni contro 6 nei 45 precedenti.",
+    "26 evidenze negli ultimi 45 giorni contro 14 nei 45 precedenti.",
     "Fonti distinte che ne parlano: 2.",
-    "Momentum calcolato: +14 (scala da -100 a +100)."
+    "Momentum calcolato: +30 (scala da -100 a +100)."
    ],
    "hypotheses": [
     "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
@@ -222,34 +222,19 @@
    "generated_by": "regole",
    "sector_id": "operations",
    "sector_name": "Industria e Operations",
-   "topic": "logistics",
+   "topic": "warehouse",
    "sources": [
     {
-     "title": "Victoria’s Secret freight costs rise as some logistics go in-house",
-     "link": "https://www.supplychaindive.com/news/victorias-secret-freight-costs-rise-as-some-logistics-go-in-house/876729/",
-     "source": "supplychaindive"
-    },
-    {
-     "title": "Molson Coors, Primo Brands use fuel hedging to tackle logistics costs",
-     "link": "https://www.supplychaindive.com/news/molson-coors-primo-brands-use-fuel-hedging-to-tackle-logistics-costs/875552/",
-     "source": "supplychaindive"
-    },
-    {
-     "title": "How Home Depot built the missing logistics piece for its Pro business",
-     "link": "https://www.supplychaindive.com/news/how-home-depot-built-the-missing-logistics-piece-for-its-pro-business/874331/",
-     "source": "supplychaindive"
-    },
-    {
-     "title": "Amazon to expand fuel and logistics surcharge to more services",
-     "link": "https://www.supplychaindive.com/news/amazon-to-expand-fuel-and-logistics-surcharge-to-more-services/874693/",
+     "title": "Lands’ End fulfillment costs rise in thick of WMS rollout",
+     "link": "https://www.supplychaindive.com/news/lands-end-fulfillment-costs-rise-in-thick-of-wms-rollout/876918/",
      "source": "supplychaindive"
     }
    ],
    "baseline": {
-    "momentum": 14,
-    "recent": 8,
-    "previous": 6,
-    "evidence_30": 6
+    "momentum": 30,
+    "recent": 26,
+    "previous": 14,
+    "evidence_30": 15
    }
   },
   {

@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-11",
+ "generated_by": "regole",
+ "visions": [
+  {
+   "headline": "reasoning: in crescita",
+   "facts": [
+    "1330 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
+    "Fonti distinte che ne parlano: 2.",
+    "Momentum calcolato: +100 (scala da -100 a +100)."
+   ],
+   "hypotheses": [
+    "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
+   ],
+   "scenarios": [
+    {
+     "label": "Prosegue",
+     "text": "Le evidenze continuano ad aumentare e l'argomento entra nel dibattito generale."
+    },
+    {
+     "label": "Si ferma",
+     "text": "Il picco era legato a pochi eventi e l'attenzione torna ai livelli precedenti."
+    }
+   ],
+   "confidence": "media",
+   "limits": "Basato su conteggi di notizie da poche fonti pubbliche: non misura qualita' o impatto reale.",
+   "generated_by": "regole",
+   "sector_id": "ai-tech",
+   "sector_name": "AI e tecnologia",
+   "topic": "reasoning",
+   "sources": [
+    {
+     "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
+     "link": "https://arxiv.org/abs/2612.15896",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning",
+     "link": "https://arxiv.org/abs/2612.15968",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
+     "link": "https://arxiv.org/abs/2612.16090",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "DTBrain: A Seven-Faculty Cognitive Substrate, Multi-Faculty Derivation, and Self-Model Architecture for Sovereign Digital Twins",
+     "link": "https://arxiv.org/abs/2612.16502",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling",
+     "link": "https://arxiv.org/abs/2612.16509",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking",
+     "link": "https://arxiv.org/abs/2612.16618",
+     "source": "arxiv-cs-ai"
+    }
+   ],
+   "baseline": {
+    "momentum": 100,
+    "recent": 1330,
+    "previous": 0,
+    "evidence_30": 1330
+   }
+  },
+  {
+   "headline": "RAG: in crescita",
+   "facts": [
+    "114 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
+    "Fonti distinte che ne parlano: 2.",
+    "Momentum calcolato: +100 (scala da -100 a +100)."
+   ],
+   "hypotheses": [
+    "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
+   ],
+   "scenarios": [
+    {
+     "label": "Prosegue",
+     "text": "Le evidenze continuano ad aumentare e l'argomento entra nel dibattito generale."
+    },
+    {
+     "label": "Si ferma",
+     "text": "Il picco era legato a pochi eventi e l'attenzione torna ai livelli precedenti."
+    }
+   ],
+   "confidence": "media",
+   "limits": "Basato su conteggi di notizie da poche fonti pubbliche: non misura qualita' o impatto reale.",
+   "generated_by": "regole",
+   "sector_id": "ai-tech",
+   "sector_name": "AI e tecnologia",
+   "topic": "RAG",
+   "sources": [
+    {
+     "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+     "link": "https://arxiv.org/abs/2612.16400",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Beyond Speedups: Capability, Correctness, and Coverage in Agentic Kernel Generation",
+     "link": "https://arxiv.org/abs/2612.15895",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "A Four-Layer Neurosymbolic Hyperontology Architecture for Local Retrieval-Augmented Generation: Integrating Syntactic n-Grams, Soft Cosine S",
+     "link": "https://arxiv.org/abs/2612.16054",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "Pointing the Way, Hiding the Destination: Practical Private Dense Retrieval at Scale",
+     "link": "https://arxiv.org/abs/2608.25735",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation",
+     "link": "https://arxiv.org/abs/2612.15364",
+     "source": "arxiv-cs-ai"
+    },
+    {
+     "title": "RadXAI: Evidence-Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data",
+     "link": "https://arxiv.org/abs/2612.14150",
+     "source": "arxiv-cs-ai"
+    }
+   ],
+   "baseline": {
+    "momentum": 100,
+    "recent": 114,
+    "previous": 0,
+    "evidence_30": 114
+   }
+  },
+  {
+   "headline": "automation: in crescita",
+   "facts": [
+    "8 evidenze negli ultimi 45 giorni contro 0 nei 45 precedenti.",
+    "Fonti distinte che ne parlano: 2.",
+    "Momentum calcolato: +100 (scala da -100 a +100)."
+   ],
+   "hypotheses": [
+    "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
+   ],
+   "scenarios": [
+    {
+     "label": "Prosegue",
+     "text": "Le evidenze continuano ad aumentare e l'argomento entra nel dibattito generale."
+    },
+    {
+     "label": "Si ferma",
+     "text": "Il picco era legato a pochi eventi e l'attenzione torna ai livelli precedenti."
+    }
+   ],
+   "confidence": "media",
+   "limits": "Basato su conteggi di notizie da poche fonti pubbliche: non misura qualita' o impatto reale.",
+   "generated_by": "regole",
+   "sector_id": "operations",
+   "sector_name": "Industria e Operations",
+   "topic": "automation",
+   "sources": [
+    {
+     "title": "Physical AI funding surged in 2026, driven by Bezos’ Prometheus startup",
+     "link": "https://www.manufacturingdive.com/news/physical-ai-funding-surge-2026-bezos-prometheus-startup/876554/",
+     "source": "manufacturingdive"
+    },
+    {
+     "title": "How goods-to-person automation helps distributors increase throughput without adding space",
+     "link": "https://www.supplychaindive.com/spons/how-goods-to-person-automation-helps-distributors-increase-throughput-witho/876017/",
+     "source": "supplychaindive"
+    },
+    {
+     "title": "Data center development in flux after midterm election results",
+     "link": "https://www.manufacturingdive.com/news/data-center-development-in-flux-after-midterm-election-results-rockwell/876118/",
+     "source": "manufacturingdive"
+    },
+    {
+     "title": "How Lego is leveraging automation with its latest Portugal factory",
+     "link": "https://www.supplychaindive.com/news/how-lego-is-leveraging-automation-with-its-latest-portugal-factory/875620/",
+     "source": "supplychaindive"
+    },
+    {
+     "title": "Procter & Gamble plans supply chain workforce cuts as automation expands",
+     "link": "https://www.supplychaindive.com/news/procter-gamble-plans-supply-chain-workforce-cuts-as-automation-expands/875533/",
+     "source": "supplychaindive"
+    },
+    {
+     "title": "From PLCs to AI: How Rockwell Automation is evolving in the digital age",
+     "link": "https://www.manufacturingdive.com/news/how-rockwell-automation-evolving-digital-age-plcs-ai-orchestration/875468/",
+     "source": "manufacturingdive"
+    }
+   ],
+   "baseline": {
+    "momentum": 100,
+    "recent": 8,
+    "previous": 0,
+    "evidence_30": 8
+   }
+  },
+  {
+   "headline": "warehouse: in crescita",
+   "facts": [
+    "26 evidenze negli ultimi 45 giorni contro 14 nei 45 precedenti.",
+    "Fonti distinte che ne parlano: 2.",
+    "Momentum calcolato: +30 (scala da -100 a +100)."
+   ],
+   "hypotheses": [
+    "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
+   ],
+   "scenarios": [
+    {
+     "label": "Prosegue",
+     "text": "Le evidenze continuano ad aumentare e l'argomento entra nel dibattito generale."
+    },
+    {
+     "label": "Si ferma",
+     "text": "Il picco era legato a pochi eventi e l'attenzione torna ai livelli precedenti."
+    }
+   ],
+   "confidence": "media",
+   "limits": "Basato su conteggi di notizie da poche fonti pubbliche: non misura qualita' o impatto reale.",
+   "generated_by": "regole",
+   "sector_id": "operations",
+   "sector_name": "Industria e Operations",
+   "topic": "warehouse",
+   "sources": [
+    {
+     "title": "Lands’ End fulfillment costs rise in thick of WMS rollout",
+     "link": "https://www.supplychaindive.com/news/lands-end-fulfillment-costs-rise-in-thick-of-wms-rollout/876918/",
+     "source": "supplychaindive"
+    }
+   ],
+   "baseline": {
+    "momentum": 30,
+    "recent": 26,
+    "previous": 14,
+    "evidence_30": 15
+   }
+  },
+  {
+   "headline": "wearable: in crescita",
+   "facts": [
+    "16 evidenze negli ultimi 45 giorni contro 8 nei 45 precedenti.",
+    "Fonti distinte che ne parlano: 2.",
+    "Momentum calcolato: +33 (scala da -100 a +100)."
+   ],
+   "hypotheses": [
+    "Se il ritmo di crescita continua, l'argomento potrebbe consolidarsi nelle prossime settimane (ipotesi, non previsione)."
+   ],
+   "scenarios": [
+    {
+     "label": "Prosegue",
+     "text": "Le evidenze continuano ad aumentare e l'argomento entra nel dibattito generale."
+    },
+    {
+     "label": "Si ferma",
+     "text": "Il picco era legato a pochi eventi e l'attenzione torna ai livelli precedenti."
+    }
+   ],
+   "confidence": "media",
+   "limits": "Basato su conteggi di notizie da poche fonti pubbliche: non misura qualita' o impatto reale.",
+   "generated_by": "regole",
+   "sector_id": "sport",
+   "sector_name": "Sport e innovazione",
+   "topic": "wearable",
+   "sources": [
+    {
+     "title": "Tiny magnets deep inside the brain could transform Parkinson’s treatment",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261116023354.htm",
+     "source": "sciencedaily-sports"
+    },
+    {
+     "title": "New wearable ultrasound patch boosts REM sleep without drugs or surgery",
+     "link": "https://www.sciencedaily.com/releases/2026/11/261116014842.htm",
+     "source": "sciencedaily-sports"
+    }
+   ],
+   "baseline": {
+    "momentum": 33,
+    "recent": 16,
+    "previous": 8,
+    "evidence_30": 9
+   }
+  },
+  {
+   "headline": "smartwatch: segnale da osservare",
+   "facts": [
+    "5 evidenze negli ultimi 45 giorni contro 2 nei 45 precedenti.",
+    "Fonti distinte che ne parlano: 1."
+   ],
+   "hypotheses": [
+    "Segnale ancora debole: potrebbe essere rumore. Va solo tenuto d'occhio."
+   ],
+   "scenarios": [
+    {
+     "label": "Si conferma",
+     "text": "Nei prossimi giorni compaiono nuove evidenze da fonti diverse."
+    },
+    {
+     "label": "Svanisce",
+     "text": "Non arrivano altre evidenze e il segnale scompare."
+    }
+   ],
+   "confidence": "bassa",
+   "limits": "Basato su conteggi di notizie da poche fonti pubbliche: non misura qualita' o impatto reale.",
+   "generated_by": "regole",
+   "sector_id": "sport",
+   "sector_name": "Sport e innovazione",
+   "topic": "smartwatch",
+   "sources": [],
+   "baseline": {
+    "momentum": null,
+    "recent": 5,
+    "previous": 2,
+    "evidence_30": 5
+   }
+  }
+ ]
+}

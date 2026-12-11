@@ -3,22 +3,22 @@
   {
    "a": "multimodal",
    "b": "reasoning",
-   "count": 167
+   "count": 173
   },
   {
    "a": "agentic",
    "b": "reasoning",
-   "count": 137
+   "count": 141
   },
   {
    "a": "fine-tuning",
    "b": "reasoning",
-   "count": 86
+   "count": 88
   },
   {
    "a": "agentic",
    "b": "multimodal",
-   "count": 56
+   "count": 59
   },
   {
    "a": "fine-tuning",
@@ -46,14 +46,14 @@
    "count": 20
   },
   {
+   "a": "multimodal",
+   "b": "robotics",
+   "count": 20
+  },
+  {
    "a": "reasoning",
    "b": "robotics",
    "count": 19
-  },
-  {
-   "a": "multimodal",
-   "b": "robotics",
-   "count": 18
   },
   {
    "a": "agentic",
@@ -81,14 +81,14 @@
    "count": 12
   },
   {
-   "a": "RAG",
-   "b": "multimodal",
+   "a": "AI agent",
+   "b": "reasoning",
    "count": 11
   },
   {
-   "a": "AI agent",
-   "b": "reasoning",
-   "count": 10
+   "a": "RAG",
+   "b": "multimodal",
+   "count": 11
   },
   {
    "a": "automation",
@@ -101,13 +101,13 @@
    "count": 8
   },
   {
-   "a": "AI agent",
-   "b": "agentic",
-   "count": 6
-  },
-  {
    "a": "fine-tuning",
    "b": "humanoid",
+   "count": 7
+  },
+  {
+   "a": "AI agent",
+   "b": "agentic",
    "count": 6
   },
   {
